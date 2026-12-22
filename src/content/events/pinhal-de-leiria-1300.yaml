@@ -1,0 +1,156 @@
+id: pinhal-de-leiria-1300
+slug:
+  pt: a-floresta-plantada-contra-a-areia
+  en: the-forest-planted-against-the-sand
+  ru: les-kotoryy-sazhali-protiv-peska
+title:
+  pt: A floresta plantada contra a areia
+  en: The Forest Planted Against the Sand
+  ru: Лес, который сажали против песка
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1300
+year_label:
+  pt: cerca de 1300
+  en: around 1300
+  ru: около 1300
+year_scale:
+  pt: c. 1300
+  en: c. 1300
+  ru: ок. 1300
+place:
+  name:
+    pt: Pinhal de Leiria, Marinha Grande
+    en: Leiria Pine Forest, Marinha Grande
+    ru: Королевский лес Лейрии, Маринья-Гранде
+  short:
+    pt: Leiria
+    en: Leiria
+    ru: Лейрия
+  lat: 39.735797
+  lon: -8.9665081
+bridge:
+  name: Mata Nacional de Leiria (Parque de Merendas do Tremelgo)
+  title:
+    pt: Mata Nacional de Leiria (Pinhal do Rei)
+    en: Leiria National Forest (the King’s Pinewood)
+    ru: Национальный лес Лейрии (Королевский лес)
+  address: Marinha Grande
+  lat: 39.735797
+  lon: -8.9665081
+  maps_url: https://www.google.com/maps/place/Parque+de+Merendas+do+Tremelgo/@39.735797,-8.9665081,17z
+  url: https://en.wikipedia.org/wiki/Marinha_Grande
+  note:
+    pt: O pinhal real junto ao oceano, a maior mata nacional de Portugal, em replantação desde o incêndio de 2017.
+    en: The royal pine forest by the ocean, Portugal’s largest national forest, being replanted since the 2017 fire.
+    ru: Королевский сосновый лес у океана, самый большой национальный лес Португалии, который засаживают заново после пожара 2017 года.
+area: leiria
+threads:
+  - natureza
+  - mar
+importance: 2
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: O mar empurrava dunas para os campos; o rei travou-as com pinheiros.
+  en: The ocean pushed dunes onto fields; the king stopped them with pines.
+  ru: Океан двигал на поля целые песчаные холмы, а король остановил их соснами.
+seo:
+  title:
+    pt: O pinhal do rei contra a areia · Leiria
+    en: The King’s Pinewood Against the Sand · Leiria
+    ru: Королевский лес против песка · Лейрия
+story:
+  pt: |-
+    D. Dinis, que reinou de 1279 a 1325, ficou conhecido como o Lavrador. Apoiava a lavoura, secava pântanos e cuidava de que a terra alimentasse o país.
+
+    Na costa junto a Leiria, era o oceano que estragava a terra. O vento do Atlântico empurrava a areia para o interior, e as dunas avançavam sobre os campos e cobriam-nos. Não havia nada que segurasse a areia nua.
+
+    Quem começou a plantar pinheiros ali foi o pai de D. Dinis, D. Afonso III. D. Dinis continuou-o em tal escala que a mata passou a chamar-se Pinhal do Rei. O pinheiro-bravo cresce em areia pobre, as suas raízes seguram as dunas, e a parede de árvores protege os campos do vento.
+
+    A areia parou. O pinhal é considerado a primeira floresta plantada pelo homem em Portugal a esta escala e é hoje a Mata Nacional de Leiria, com mais de 11 mil hectares.
+  en: |-
+    King Dinis, who reigned from 1279 to 1325, was nicknamed the Farmer. He promoted farming, drained marshes and made sure the land fed the country.
+
+    On the coast near Leiria, the ocean was ruining the land. The Atlantic wind drove sand inland, and the dunes crept over the fields and buried them. There was nothing to hold the bare sand in place.
+
+    Pine planting there had begun under Dinis’s father, Afonso III. Dinis carried it on at such a scale that the forest came to be called the King’s Pinewood, Pinhal do Rei. Maritime pine grows in poor sand, its roots hold the dunes, and a wall of trees shields the fields from the wind.
+
+    The sand was stopped. The forest is considered the first in Portugal planted by people on such a scale, and today it is the Leiria National Forest, more than 11,000 hectares.
+  ru: |-
+    Короля Диниша, правившего с 1279 по 1325 год, прозвали Земледельцем. Он поддерживал земледелие, осушал болота и заботился о том, чтобы земля кормила страну.
+
+    На побережье у Лейрии земле мешал океан. Ветер с Атлантики гнал песок вглубь суши, дюны ползли на поля и засыпали их. Голый песок нечем было удержать.
+
+    Сажать здесь сосны начал ещё отец Диниша, Афонсу III. Диниш продолжил это в таком размахе, что лес назвали Королевским, Пиньял-ду-Рей. Приморская сосна растёт на бедном песке, её корни держат дюны, а стена деревьев закрывает поля от ветра.
+
+    Песок остановили. Лес считают первым в Португалии, который люди посадили в таком масштабе, и сегодня это Национальный лес Лейрии, больше 11 тысяч гектаров.
+meanwhile:
+  - scope: world
+    year: 1300
+    text:
+      pt: O papa Bonifácio VIII proclamou em Roma o primeiro Ano Santo
+      en: Pope Boniface VIII proclaimed the first Jubilee Year in Rome
+      ru: Папа Бонифаций VIII провозгласил в Риме первый Юбилейный год
+    source: https://en.wikipedia.org/wiki/Jubilee_(Christianity)
+more:
+  pt: |-
+    O pinhal não servia apenas de proteção. A sua madeira ia para a construção naval, e da resina fazia-se o pez usado para calafetar embarcações. Quinhentos anos depois, deu vida a toda uma indústria. No século XVIII, na vizinha Marinha Grande, funcionava a Real Fábrica de Vidros, e os seus fornos eram alimentados com lenha do pinhal do rei. O inglês Guilherme Stephens, no tempo de Pombal, fez dela a maior do país, e ainda hoje se faz vidro na Marinha Grande.
+
+    Os pinheiros daqui espalharam-se também pelo mundo: sementes de pinheiro-bravo de Leiria foram usadas em plantações na Austrália, na África do Sul e na Nova Zelândia. Em outubro de 2017, o pinhal ardeu quase todo nos grandes incêndios florestais: o fogo passou por cerca de 86% da área. Está a ser replantado, e as novas árvores crescem onde se semeava no tempo de D. Dinis.
+  en: |-
+    The forest was more than a shield. Its timber went into shipbuilding, and its resin made the pitch used to caulk ships. Five hundred years later, it gave life to a whole industry. In the 18th century, the Royal Glass Factory operated in nearby Marinha Grande, and its furnaces burned wood from the king’s forest. The Englishman William Stephens made it the biggest in the country under Pombal, and glass is still made in Marinha Grande today.
+
+    Pines from here also spread around the world: seeds of Leiria maritime pine were used for plantations in Australia, South Africa and New Zealand. In October 2017, the forest burned almost entirely in the great wildfires: the fire swept through about 86% of it. It is being replanted, and the new trees grow where seeds were sown in Dinis’s time.
+  ru: |-
+    Лес был не только защитой. Его древесина шла на корабельное дело, а из смолы делали пек, которым конопатили суда. Через пятьсот лет он дал жизнь и целой отрасли. В XVIII веке в соседней Маринья-Гранде работала Королевская стекольная фабрика, и печи её топили дровами из королевского леса. Англичанин Уильям Стивенс при Помбале сделал её крупнейшей в стране, и стекло в Маринья-Гранде делают до сих пор.
+
+    Сосны отсюда разошлись и по миру: семена приморской сосны из Лейрии брали для лесопосадок в Австралии, Южной Африке и Новой Зеландии. А в октябре 2017 года лес почти целиком сгорел во время больших лесных пожаров: огонь прошёл около 86% площади. Его засаживают заново, и новые деревья растут там, где их сеяли при Динише.
+myth:
+  verdict: part
+  statement:
+    pt: O Pinhal de Leiria foi plantado por D. Dinis
+    en: The Leiria pine forest was planted by King Dinis
+    ru: Королевский лес у Лейрии посадил король Диниш
+  answer:
+    pt: Quem o começou a plantar foi o pai de D. Dinis, D. Afonso III. D. Dinis mandou semear pinheiro em áreas enormes para travar as dunas.
+    en: Planting was begun by Dinis’s father, Afonso III. Dinis had huge areas sown with pine to stop the dunes.
+    ru: Начал его сажать отец Диниша, Афонсу III. Диниш велел засеять сосной огромные участки, чтобы остановить дюны.
+sources:
+  - title: Jornal de Negócios, "O Pinhal do Rei foi deposto pelo Estado"
+    url: https://www.jornaldenegocios.pt/weekend/detalhe/o-pinhal-do-rei-foi-deposto-pelo-estado
+    type: website
+    accessed: 2026-12-22
+  - title: "Wikipedia: Marinha Grande"
+    url: https://en.wikipedia.org/wiki/Marinha_Grande
+    type: reference
+    accessed: 2026-12-22
+  - title: "Infopédia: Residência/Fábrica dos irmãos Stephens"
+    url: https://www.infopedia.pt/$residenciafabrica-dos-irmaos-stephens
+    type: website
+    accessed: 2026-12-22
+  - title: "Odivelas: Biografia de D. Dinis"
+    url: https://odivelasamexer.cm-odivelas.pt/cmodivelas/uploads/writer_file/document/300/biografia_d_dinis.pdf
+    type: website
+    accessed: 2026-12-22
+image:
+  file: pinhal-de-leiria-1300.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: numa duna junto ao mar, camponeses com pás e cestos plantam pinheiros pequenos; um rei de coroa e capa fala com um velho que se apoia numa pá, e à direita ergue-se um pinhal de árvores altas."
+    en: "Blue-and-white azulejo panel: on a dune by the sea, peasants with spades and baskets plant young pines; a crowned king in a cape speaks with an old man leaning on a spade, and a forest of tall pines rises on the right."
+    ru: "Панно из сине-белых азулежу: на дюне у моря крестьяне с лопатами и корзинами сажают молодые сосны; король в короне и плаще говорит со стариком, опирающимся на лопату, а справа поднимается лес высоких сосен."
+  caption:
+    pt: A plantação de pinheiros contra as dunas, por volta de 1300. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: Planting pines against the dunes, around 1300. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Посадка сосен против дюн, около 1300 года. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+related:
+  - obidos-vila-das-rainhas-1282
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true

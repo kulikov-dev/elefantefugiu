@@ -1,0 +1,132 @@
+id: testamento-afonso-ii-1214
+slug:
+  pt: o-testamento-que-nao-foi-escrito-em-latim
+  en: the-will-that-wasnt-written-in-latin
+  ru: zaveschanie-kotoroe-napisali-ne-na-latyni
+title:
+  pt: O testamento que não foi escrito em latim
+  en: The Will That Wasn’t Written in Latin
+  ru: Завещание, которое написали не на латыни
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1214
+place:
+  name:
+    pt: Coimbra
+    en: Coimbra
+    ru: Коимбра
+  short:
+    pt: Coimbra
+    en: Coimbra
+    ru: Коимбра
+  lat: 40.2109418
+  lon: -8.4287188
+bridge:
+  name: Arquivo Nacional da Torre do Tombo
+  title:
+    pt: Arquivo Nacional da Torre do Tombo
+    en: Torre do Tombo National Archive
+    ru: Национальный архив Торре-ду-Томбу
+  address: Alameda da Universidade, Lisboa
+  lat: 38.7546787
+  lon: -9.1565156
+  maps_url: https://www.google.com/maps/place/Arquivo+Nacional+da+Torre+do+Tombo/@38.7546829,-9.1590905,17z/data=!3m1!4b1!4m6!3m5!1s0xd1932fd5cd1fd31:0xfa51757a13c5b171!8m2!3d38.7546787!4d-9.1565156
+  url: https://en.wikipedia.org/wiki/Will_of_Afonso_II_of_Portugal
+  note:
+    pt: Aqui se guarda a cópia do testamento de D. Afonso II enviada em 1214 ao arcebispo de Braga.
+    en: The copy of Afonso II’s will sent to the archbishop of Braga in 1214 is kept here.
+    ru: Здесь хранится копия завещания Афонсу II, которую в 1214 году отправили архиепископу Браги.
+threads:
+  - palavras-que-zarparam
+importance: 2
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: "Primeiro texto português com data certa: o testamento de um rei saudável."
+  en: "First Portuguese text with a certain date: a healthy king’s will."
+  ru: Первый португальский текст с точной датой — завещание здорового короля.
+story:
+  pt: |-
+    No início do século XIII, em Portugal falava-se a língua da terra, mas escrevia-se em latim: era assim nas leis, nos contratos e nas cartas.
+
+    A 27 de junho de 1214, em Coimbra, o rei D. Afonso II, neto do primeiro rei, ditou o seu testamento. Tinha 29 anos e, como diz o texto, estava «são e salvo», mas pensava no dia da sua morte. Nomeou herdeiro o filho, D. Sancho, e pediu que depois da sua morte a mulher, os filhos e o reino vivessem em paz.
+
+    O mais importante deste documento não é o conteúdo, mas a língua. O testamento não está escrito em latim, mas na língua que as pessoas falavam. É muitas vezes apontado como o primeiro texto em português com data conhecida com certeza.
+  en: |-
+    In the early 13th century, people in Portugal spoke their own language but wrote in Latin: that was the rule for laws, contracts and letters.
+
+    On June 27, 1214, in Coimbra, King Afonso II, grandson of the first king, dictated his will. He was 29 and, as the text says, “safe and sound,” but he was thinking about the day of his death. He named his son Sancho as heir and asked that after his death his wife, his children and the kingdom live in peace.
+
+    What matters most about this document isn’t what it says but the language. The will is written not in Latin but in the language people spoke. It is often called the first text in Portuguese whose date is known for certain.
+  ru: |-
+    В начале XIII века в Португалии говорили на своём языке, а писали на латыни: так полагалось в законах, договорах и письмах.
+
+    27 июня 1214 года в Коимбре король Афонсу II, внук первого короля, продиктовал завещание. Ему было 29 лет, и, как сказано в тексте, он был «здоров и невредим», но думал о дне своей смерти. Наследником он назвал сына Саншу и просил, чтобы после его смерти жена, дети и королевство жили в мире.
+
+    Главное в этом документе не содержание, а язык. Завещание написано не на латыни, а на языке, на котором говорили люди. Его часто называют первым текстом на португальском, у которого точно известна дата.
+more:
+  pt: |-
+    Houve textos antes, mas com eles é mais complicado. Há registos atribuídos mais ou menos aos mesmos anos, ou até ao fim do século XII, mas não têm data certa, e os historiadores discutem quando foram escritos. O testamento traz a data no próprio texto, e por isso os linguistas contam a partir dele a história do português escrito.
+
+    O testamento foi copiado em vários exemplares, e sobreviveram duas cópias. Uma foi enviada ao arcebispo de Braga e está hoje na Torre do Tombo. Começa com as palavras «En'o nome de Deus». Um português de hoje lê-as sem dicionário.
+  en: |-
+    There were earlier texts, but they’re trickier. Some records are dated to roughly the same years, or even the late 12th century, but they carry no exact date, and historians argue about when they were written. The will has its date in the text itself, which is why linguists count the history of written Portuguese from it.
+
+    The will was copied several times, and two copies survive. One was sent to the archbishop of Braga and is now in the Torre do Tombo. It begins with the words “En’o nome de Deus,” “In the name of God.” A Portuguese speaker today can read them without a dictionary.
+  ru: |-
+    Были тексты и раньше, но с ними сложнее. Есть записи, которые относят примерно к тем же годам или даже к концу XII века, но точной даты у них нет, и историки спорят, когда их написали. У завещания дата стоит в самом тексте, поэтому по нему языковеды отсчитывают историю письменного португальского.
+
+    Завещание переписали в нескольких экземплярах, и две копии уцелели. Одну отправили архиепископу Браги, и сегодня она хранится в Торре-ду-Томбу. Начинается она словами «En'o nome de Deus», «Во имя Господа». Португалец сегодня прочтёт их без словаря.
+myth:
+  verdict: myth
+  statement:
+    pt: Os primeiros documentos de Portugal foram escritos em português
+    en: Portugal’s first documents were written in Portuguese
+    ru: Первые документы Португалии писали по-португальски
+  answer:
+    pt: Durante muito tempo escreveu-se em latim. O testamento de D. Afonso II, de 1214, é considerado o primeiro texto português com data certa.
+    en: For a long time people wrote in Latin. Afonso II’s will of 1214 is considered the first Portuguese text with a certain date.
+    ru: Долго писали на латыни. Завещание Афонсу II 1214 года считают первым португальским текстом с точной датой.
+sources:
+  - title: "Wikipedia: Will of Afonso II of Portugal"
+    url: https://en.wikipedia.org/wiki/Will_of_Afonso_II_of_Portugal
+    type: reference
+    accessed: 2026-12-22
+image:
+  file: testamento-afonso-ii-1214.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: um pergaminho enrolado nas pontas, coberto de linhas de escrita, com um selo de cera preso por um cordão."
+    en: "Blue-and-white azulejo panel: a parchment with curled edges covered in lines of handwriting, with a wax seal hanging from a cord."
+    ru: "Панно из сине-белых азулежу: свиток с загнутыми краями, покрытый строками рукописного текста, с восковой печатью на шнуре."
+  caption:
+    pt: Pergaminho com selo de cera. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: A parchment with a wax seal. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Свиток с восковой печатью. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: testamento-afonso-ii-1214-detalhe.webp
+  alt:
+    pt: "Folha de pergaminho com texto manuscrito: o testamento de Afonso II."
+    en: "A parchment sheet with handwritten text: the will of Afonso II."
+    ru: "Лист пергамента с рукописным текстом: завещание Афонсу II."
+  caption:
+    pt: O testamento de Afonso II, 27 de junho de 1214. Torre do Tombo.
+    en: The will of Afonso II, June 27, 1214. Torre do Tombo.
+    ru: Завещание Афонсу II, 27 июня 1214 года. Торре-ду-Томбу.
+  author:
+    pt: Chancelaria de Afonso II
+    en: Chancery of Afonso II
+    ru: Канцелярия Афонсу II
+  license: Public domain
+  source_url: https://commons.wikimedia.org/wiki/File:Testamento_de_Afonso_II_de_Portugal.jpg
+  ai: false
+  focus: 50% 50%
+status: ready
+cabinet: testamento-afonso-ii-1214
+published: 2026-12-22
+placeholder: false
+ru_ready: true

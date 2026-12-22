@@ -1,0 +1,163 @@
+id: sao-mamede-1128
+slug:
+  pt: o-rei-que-comecou-com-uma-guerra-contra-a-mae
+  en: the-king-who-started-with-a-war-against-his-mother
+  ru: korol-kotoryy-nachal-s-voyny-protiv-materi
+title:
+  pt: O rei que começou com uma guerra contra a mãe
+  en: The King Who Started With a War Against His Mother
+  ru: Король, который начал с войны против матери
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1128
+day: 06-24
+place:
+  name:
+    pt: Guimarães
+    en: Guimarães
+    ru: Гимарайнш
+  short:
+    pt: Guimarães
+    en: Guimarães
+    ru: Гимарайнш
+  lat: 41.4478935
+  lon: -8.2903191
+bridge:
+  name: Castelo de Guimarães
+  title:
+    pt: Castelo de Guimarães
+    en: Guimarães Castle
+    ru: Замок Гимарайнш
+  address: Rua Conde D. Henrique, Guimarães
+  lat: 41.4478935
+  lon: -8.2903191
+  maps_url: https://www.google.com/maps/place/%D0%97%D0%B0%D0%BC%D0%BE%D0%BA+%D0%93%D0%B8%D0%BC%D0%B0%D1%80%D0%B0%D0%B9%D0%BD%D1%88/@41.4478975,-8.292894,17z/data=!3m1!4b1!4m6!3m5!1s0xd24efec66173c23:0xfce99770ca56ac39!8m2!3d41.4478935!4d-8.2903191!16zL20vMDY4Zjh3!18m1!1e1
+  url: https://en.wikipedia.org/wiki/Guimar%C3%A3es_Castle
+  note:
+    pt: O castelo dos condes, reconstruído quase de raiz até 1940; numa torre da muralha, a inscrição «Aqui nasceu Portugal».
+    en: The counts’ castle, rebuilt almost from scratch by 1940; on a tower of the wall, the words “Aqui nasceu Portugal.”
+    ru: Замок графов, почти заново восстановленный к 1940 году; на башне городской стены надпись «Aqui nasceu Portugal».
+area: guimaraes
+threads:
+  - poder-e-revolta
+  - gente-como-nos
+importance: 1
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: O primeiro rei de Portugal começou por derrotar o exército da mãe.
+  en: Portugal’s first king began by defeating his own mother’s army.
+  ru: Первый король Португалии начал с того, что разбил войско собственной матери.
+seo:
+  title:
+    pt: Filho contra mãe · Guimarães, 1128
+    en: Son Against Mother · Guimarães, 1128
+    ru: Сын против матери · Гимарайнш, 1128
+story:
+  pt: |-
+    No início do século XII, Portugal era um condado na periferia do reino de Leão. Governava-o a condessa D. Teresa, viúva do primeiro conde. O seu grande apoio era o nobre galego Fernão Peres de Trava, e a nobreza local temia que o condado acabasse nas mãos da Galiza.
+
+    Os descontentes juntaram-se em torno do filho de Teresa, o jovem Afonso Henriques. A 24 de junho de 1128, em São Mamede, perto de Guimarães, as suas tropas derrotaram o exército da mãe. Teresa e Fernão Peres não foram executados nem presos, mas expulsos do condado. Teresa morreu na Galiza cerca de dois anos depois.
+
+    O filho passou a governar o condado. Onze anos mais tarde, intitulou-se rei.
+  en: |-
+    In the early 12th century, Portugal was a county on the edge of the kingdom of León. It was ruled by Countess Teresa, widow of the first count. Her chief support was the Galician nobleman Fernão Peres de Trava, and the local nobles feared the county would fall under Galicia.
+
+    The discontented gathered around Teresa’s son, young Afonso Henriques. On June 24, 1128, at São Mamede near Guimarães, his men defeated his mother’s army. Teresa and Fernão Peres were neither executed nor imprisoned, but expelled from the county. Teresa died in Galicia about two years later.
+
+    The son took over the county. Eleven years later, he called himself king.
+  ru: |-
+    В начале XII века Португалия была графством на окраине королевства Леон. Правила им графиня Тереза, вдова первого графа. Опорой ей был галисийский вельможа Фернан Перес де Трава, и местная знать боялась, что графство уйдёт под Галисию.
+
+    Недовольные собрались вокруг сына Терезы, молодого Афонсу Энрикеша. 24 июня 1128 года у Сан-Мамеде, под Гимарайншем, его отряды разбили войско матери. Терезу и Фернана Переса не казнили и не заточили, а выслали из графства. Тереза умерла в Галисии примерно через два года.
+
+    Графством стал править сын. Через одиннадцать лет он назвал себя королём.
+meanwhile:
+  - scope: world
+    year: 1129
+    text:
+      pt: Em França, o concílio de Troyes aprovou a regra dos Templários (1129)
+      en: In France, the Council of Troyes approved the rule of the Knights Templar (1129)
+      ru: Во Франции собор в Труа утвердил устав ордена тамплиеров (1129)
+    source: https://en.wikipedia.org/wiki/Council_of_Troyes_(1129)
+more:
+  pt: |-
+    Da batalha em si sabe-se pouco: as crónicas não guardaram nem o número de combatentes, nem o desenrolar do combate. Tornou-se a batalha principal mais tarde, quando o país começou a procurar o lugar onde nascera. A resposta parecia evidente: Guimarães, onde viviam os condes e onde, segundo a tradição, nasceu o próprio Afonso.
+
+    No século XX, esse lugar ganhou um palco à altura. O castelo de Guimarães estava então meio arruinado e, a partir de 1937, foi reconstruído quase de raiz para os 800 anos do país: reabriu a 4 de junho de 1940. E numa torre da antiga muralha surgiu, nos anos 1960, a inscrição «Aqui nasceu Portugal». Hoje quase toda a gente que visita a cidade a fotografa. O 24 de junho, dia da batalha, continua a ser feriado em Guimarães.
+  en: |-
+    Little is known about the battle itself: the chronicles kept neither the size of the armies nor how the fighting went. It became the founding battle later, when the country went looking for its birthplace. The answer seemed obvious: Guimarães, where the count and countess lived and where, by tradition, Afonso himself was born.
+
+    In the 20th century, the place got a stage to match. Guimarães Castle was half in ruins by then, and from 1937 it was rebuilt almost from scratch for the country’s 800th anniversary; it reopened on June 4, 1940. And in the 1960s, the words “Aqui nasceu Portugal,” “Portugal was born here,” appeared on a tower of the old town wall. Today almost everyone who visits the city takes a picture of them. June 24, the day of the battle, is still a holiday in Guimarães.
+  ru: |-
+    О самой битве известно немного: хроники не сохранили ни числа воинов, ни хода боя. Главной её сделали позже, когда страна стала искать, где же она родилась. Ответ напрашивался: в Гимарайнше, где жили граф с графиней и где, по преданию, родился сам Афонсу.
+
+    В XX веке это место украсили по-настоящему. Замок Гимарайнша к тому времени стоял полуразрушенным, и с 1937 года его почти заново восстановили к 800-летию страны: открыли 4 июня 1940 года. А на башне старой городской стены в 1960-х годах появилась надпись «Aqui nasceu Portugal», «Здесь родилась Португалия». Её и фотографирует сегодня почти каждый, кто приезжает в город. 24 июня, день битвы, в Гимарайнше до сих пор праздник.
+myth:
+  verdict: myth
+  statement:
+    pt: O castelo de Guimarães está intacto desde o século XII
+    en: Guimarães Castle has stood untouched since the 12th century
+    ru: Замок Гимарайнш стоит нетронутым с XII века
+  answer:
+    pt: No século XX estava meio arruinado e foi reconstruído quase de raiz para os 800 anos de Portugal, em 1940.
+    en: By the 20th century it was half in ruins, and it was rebuilt almost from scratch for Portugal’s 800th anniversary in 1940.
+    ru: К XX веку он был полуразрушен, и его почти заново восстановили к 800-летию Португалии в 1940 году.
+sources:
+  - title: "Wikipedia: Battle of São Mamede"
+    url: https://en.wikipedia.org/wiki/Battle_of_S%C3%A3o_Mamede
+    type: reference
+    accessed: 2026-12-22
+  - title: TU Chemnitz, Guimarães als Erinnerungsort
+    url: https://www.tu-chemnitz.de/phil/europastudien/swandel/erinnerung/guimaraes.htm
+    type: website
+    accessed: 2026-12-22
+  - title: "Wikipedia: List of buildings in Guimarães"
+    url: https://en.wikipedia.org/wiki/List_of_buildings_and_structures_in_Guimar%C3%A3es
+    type: reference
+    accessed: 2026-12-22
+  - title: "Wikipedia: Guimarães Castle"
+    url: https://en.wikipedia.org/wiki/Guimar%C3%A3es_Castle
+    type: reference
+    accessed: 2026-12-22
+  - title: "Rádio Renascença: Guimarães quer que 24 de junho seja feriado nacional (feriado municipal)"
+    url: https://rr.pt/noticia/pais/2023/06/23/guimaraes-quer-que-24-de-junho-seja-feriado-nacional/336515/
+    type: website
+    accessed: 2026-12-22
+image:
+  file: sao-mamede-1128.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: à esquerda, um cavaleiro de cota de malha com uma cruz na túnica e o seu exército; à direita, um nobre barbudo e uma mulher de véu a cavalo, com soldados atrás; ao fundo, um castelo no alto de uma colina."
+    en: "Blue-and-white azulejo panel: on the left, a knight in chain mail with a cross on his tunic and his army; on the right, a bearded nobleman and a veiled woman on horseback with soldiers behind them; a castle stands on a hill in the distance."
+    ru: "Панно из сине-белых азулежу: слева всадник в кольчуге с крестом на одежде и его войско; справа бородатый вельможа и женщина в покрывале верхом, за ними воины; вдали на холме замок."
+  caption:
+    pt: Antes da batalha de São Mamede, 1128. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: Before the battle of São Mamede, 1128. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Перед битвой при Сан-Мамеде, 1128 год. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: sao-mamede-1128-detalhe.webp
+  alt:
+    pt: Muralha de granito de Guimarães com as letras «Aqui nasceu Portugal» e peões à frente.
+    en: A granite wall in Guimarães with the words “Aqui nasceu Portugal” and passers-by below.
+    ru: Гранитная стена в Гимарайнше с надписью «Aqui nasceu Portugal» и прохожими внизу.
+  caption:
+    pt: Muro com a inscrição «Aqui nasceu Portugal», em Guimarães (2015).
+    en: The wall with the inscription “Aqui nasceu Portugal” (“Portugal was born here”) in Guimarães, 2015.
+    ru: Стена с надписью «Aqui nasceu Portugal» («Здесь родилась Португалия») в Гимарайнше, 2015.
+  author: Ntnlnddf
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  source_url: https://commons.wikimedia.org/wiki/File:Portugal_Nasceu_Aqui_Guimaraes.jpg
+  ai: false
+  focus: 50% 30%
+related:
+  - manifestis-probatum-1179
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true

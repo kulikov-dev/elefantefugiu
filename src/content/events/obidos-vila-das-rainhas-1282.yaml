@@ -1,0 +1,145 @@
+id: obidos-vila-das-rainhas-1282
+slug:
+  pt: um-presente-de-casamento-para-quinhentos-anos
+  en: a-wedding-gift-that-lasted-five-hundred-years
+  ru: svadebnyy-podarok-na-pyatsot-let
+title:
+  pt: Um presente de casamento para quinhentos anos
+  en: A Wedding Gift That Lasted Five Hundred Years
+  ru: Свадебный подарок на пятьсот лет
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1282
+place:
+  name:
+    pt: Óbidos
+    en: Óbidos
+    ru: Обидуш
+  short:
+    pt: Óbidos
+    en: Óbidos
+    ru: Обидуш
+  lat: 39.3635196
+  lon: -9.1569821
+bridge:
+  name: Vila de Óbidos (muralhas)
+  title:
+    pt: Vila de Óbidos (muralhas)
+    en: Óbidos (the town walls)
+    ru: Обидуш (городская стена)
+  address: Óbidos
+  lat: 39.3635196
+  lon: -9.1569821
+  maps_url: https://www.google.com/maps/place/%D0%9E%D0%B1%D0%B8%D0%B4%D1%83%D1%88/@39.3635237,-9.159557,17z/data=!3m1!4b1!4m6!3m5!1s0xd18b491cf3ee877:0x97b0ea5d39d9e6b4!8m2!3d39.3635196!4d-9.1569821!16s%2Fg%2F11bc6n34sx!18m1!1e1
+  url: https://en.wikipedia.org/wiki/Castle_of_%C3%93bidos
+  note:
+    pt: Vila no alto de uma colina, dentro de uma muralha medieval que se pode percorrer toda.
+    en: A hilltop town inside a medieval wall that you can walk all the way around.
+    ru: Городок на холме внутри средневековой стены, по которой можно пройти вокруг всего старого города.
+area: obidos
+threads:
+  - gente-como-nos
+  - poder-e-revolta
+importance: 2
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: "Óbidos, «vila das rainhas»: mais de cinco séculos oferecida a cada rainha."
+  en: "Óbidos, “town of queens”: for over five centuries each queen received it."
+  ru: "Обидуш называют «городом королев»: больше пятисот лет его дарили каждой королеве."
+story:
+  pt: |-
+    Em 1282, o rei D. Dinis casou com Isabel de Aragão, filha do rei de Aragão. A noiva era muito jovem, não tinha ainda treze anos. O dote e as arras da rainha incluíam terras e vilas de que ela recebia os rendimentos. Entre elas estava Óbidos, uma pequena vila no alto de uma colina, dentro de uma muralha.
+
+    Já antes fora dado a uma rainha: em 1210, Óbidos foi doada à rainha D. Urraca, mulher de D. Afonso II. Mas depois de Isabel o presente tornou-se costume: a vila passou a fazer parte do património de cada rainha seguinte. Assim foi até 1834, mais de cinco séculos e meio.
+
+    É por isso que Óbidos se chama «Vila das Rainhas».
+  en: |-
+    In 1282, King Dinis married Isabel of Aragon, daughter of the king of Aragon. The bride was very young, not yet thirteen. The queen’s dowry and wedding gift included lands and towns whose income went to her. Among them was Óbidos, a small hilltop town inside a wall.
+
+    It had been given to a queen before: in 1210, Óbidos went to Queen Urraca, wife of Afonso II. But after Isabel the gift became a custom: the town was part of the estate of every queen that followed. It stayed that way until 1834, more than five and a half centuries.
+
+    That’s why Óbidos is called “Vila das Rainhas,” the town of queens.
+  ru: |-
+    В 1282 году король Диниш женился на Изабелле Арагонской, дочери короля Арагона. Невеста была совсем юной, ей не было и тринадцати. В приданое и свадебный подарок королевы входили земли и города, с которых она получала доход. Среди них был Обидуш, городок на холме за крепостной стеной.
+
+    Королевам его дарили и раньше: ещё в 1210 году Обидуш получила королева Уррака, жена Афонсу II. Но после Изабеллы подарок стал обычаем: город входил в приданое каждой следующей королевы. Так продолжалось до 1834 года, больше пяти с половиной веков.
+
+    Поэтому Обидуш и называют «Vila das Rainhas», «городом королев».
+meanwhile:
+  - scope: world
+    year: 1282
+    text:
+      pt: Marco Polo estava ao serviço de Kublai Khan na China
+      en: Marco Polo was serving at Kublai Khan’s court in China
+      ru: Марко Поло служил при дворе Хубилая в Китае
+    source: https://en.wikipedia.org/wiki/Marco_Polo
+more:
+  pt: |-
+    As rainhas não só recebiam os rendimentos da vila, como também gastavam nela. A marca mais visível deixou-a D. Catarina de Áustria, mulher de D. João III. Por volta de 1570, por ordem sua, a água chegou a Óbidos por um aqueduto, cujos arcos ainda hoje atravessam os campos até às portas da vila.
+
+    A tradição acabou em 1834, quando foi extinto o antigo património das rainhas. Mas Óbidos guardou aquilo por que era amada: a muralha à volta do burgo antigo, as ruas estreitas e brancas e o nome de «vila das rainhas». Ainda hoje se pode dar a volta a toda a Óbidos antiga por cima dessa muralha.
+  en: |-
+    The queens didn’t just collect the town’s income; they also spent on it. The most visible mark was left by Catherine of Austria, wife of King João III. Around 1570, on her orders, water was brought to Óbidos by an aqueduct, and its arches still run across the fields to the town gates.
+
+    The tradition ended in 1834, when the old queens’ estate was abolished. But Óbidos kept what people loved it for: the wall around the old town, the narrow white streets and the name “town of queens.” You can still walk all the way around old Óbidos on top of that wall.
+  ru: |-
+    Королевы не только получали с города доход, но и тратили на него. Самый заметный след оставила Катарина Австрийская, жена Жуана III. Около 1570 года по её приказу в Обидуш провели воду по акведуку, и его арки до сих пор тянутся через поля к городским воротам.
+
+    Традиция кончилась в 1834 году, когда старые владения королев упразднили. Но Обидуш сохранил то, за что его любили: стену вокруг старого города, узкие белые улицы и имя «город королев». По этой стене и сегодня можно обойти весь старый Обидуш по кругу.
+myth:
+  verdict: fact
+  statement:
+    pt: Óbidos pertenceu às rainhas de Portugal durante mais de 500 anos
+    en: Óbidos belonged to Portugal’s queens for more than 500 years
+    ru: Обидуш принадлежал португальским королевам больше 500 лет
+  answer:
+    pt: D. Dinis ofereceu-a a Isabel de Aragão no casamento, em 1282, e até 1834 a vila fez parte do património de cada rainha.
+    en: King Dinis gave it to Isabel of Aragon as a wedding gift in 1282, and until 1834 the town was part of every queen’s estate.
+    ru: Король Диниш подарил его Изабелле Арагонской на свадьбу в 1282 году, и до 1834 года город входил в приданое каждой королевы.
+sources:
+  - title: "Infopédia: Óbidos"
+    url: https://www.infopedia.pt/$obidos
+    type: reference
+    accessed: 2026-12-22
+  - title: Óbidos Turismo
+    url: https://turismo.obidos.pt/?p=1693
+    type: website
+    accessed: 2026-12-22
+  - title: "Wikipedia: Castle of Óbidos"
+    url: https://en.wikipedia.org/wiki/Castle_of_%C3%93bidos
+    type: reference
+    accessed: 2026-12-22
+  - title: "Wikipedia: Óbidos Aqueduct"
+    url: https://en.wikipedia.org/wiki/%C3%93bidos_Aqueduct
+    type: reference
+    accessed: 2026-12-22
+  - title: "Infopédia: Casa das Rainhas"
+    url: https://www.infopedia.pt/$casa-das-rainhas
+    type: website
+    accessed: 2026-12-22
+  - title: "Visit Portugal: Óbidos"
+    url: https://www.visitportugal.com/en/content/obidos
+    type: website
+    accessed: 2026-12-22
+image:
+  file: obidos-vila-das-rainhas-1282.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: um rei de coroa e uma jovem rainha de véu a cavalo diante de uma vila amuralhada num monte, com escolta atrás e gente à porta a atirar flores."
+    en: "Blue-and-white azulejo panel: a crowned king and a young veiled queen on horseback before a walled hill town, with an escort behind them and townspeople at the gate throwing flowers."
+    ru: "Панно из сине-белых азулежу: король в короне и молодая королева в покрывале верхом перед городом за стенами на холме; позади свита, а у ворот горожане бросают цветы."
+  caption:
+    pt: D. Dinis e Isabel de Aragão chegam a Óbidos, 1282. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: King Dinis and Isabel of Aragon arrive in Óbidos, 1282. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Диниш и Изабел Арагонская въезжают в Обидуш, 1282 год. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+related:
+  - pinhal-de-leiria-1300
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true

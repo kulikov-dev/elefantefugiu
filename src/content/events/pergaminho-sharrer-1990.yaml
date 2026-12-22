@@ -1,0 +1,150 @@
+id: pergaminho-sharrer-1990
+slug:
+  pt: as-cancoes-do-rei-na-capa-de-outro-livro
+  en: the-kings-songs-in-another-books-binding
+  ru: pesni-korolya-v-pereplete-chuzhoy-knigi
+title:
+  pt: As canções do rei na capa de outro livro
+  en: The King’s Songs in Another Book’s Binding
+  ru: Песни короля в переплёте чужой книги
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1300
+year_label:
+  pt: cerca de 1300 (achado em 1990)
+  en: around 1300 (found in 1990)
+  ru: около 1300 (находка 1990)
+year_scale:
+  pt: c. 1300
+  en: c. 1300
+  ru: ок. 1300
+place:
+  name:
+    pt: Lisboa, Torre do Tombo
+    en: Lisbon, Torre do Tombo
+    ru: Лиссабон, Торре-ду-Томбу
+  short:
+    pt: Lisboa
+    en: Lisbon
+    ru: Лиссабон
+  lat: 38.7546787
+  lon: -9.1565156
+bridge:
+  name: Arquivo Nacional da Torre do Tombo
+  title:
+    pt: Arquivo Nacional da Torre do Tombo
+    en: Torre do Tombo National Archive
+    ru: Национальный архив Торре-ду-Томбу
+  address: Alameda da Universidade, Lisboa
+  lat: 38.7546787
+  lon: -9.1565156
+  maps_url: https://www.google.com/maps/place/Arquivo+Nacional+da+Torre+do+Tombo/@38.7546829,-9.1590905,17z/data=!3m1!4b1!4m6!3m5!1s0xd1932fd5cd1fd31:0xfa51757a13c5b171!8m2!3d38.7546787!4d-9.1565156
+  url: https://en.wikipedia.org/wiki/Pergaminho_Sharrer
+  note:
+    pt: Aqui se guarda o Pergaminho Sharrer, com sete cantigas de D. Dinis.
+    en: The Sharrer Parchment, with seven songs by King Dinis, is kept here.
+    ru: Здесь хранится пергамент Шаррера с семью песнями короля Диниша.
+threads:
+  - palavras-que-zarparam
+importance: 2
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: As cantigas de D. Dinis com música apareceram em 1990 numa encadernação.
+  en: Dinis’s songs, with music, turned up in 1990 in another book’s binding.
+  ru: Песни короля Диниша с нотами нашли в 1990 году в чужом переплёте.
+story:
+  pt: |-
+    D. Dinis não escrevia só leis, mas também cantigas de amor. Foi um dos melhores trovadores do seu tempo e escrevia em galego-português, a língua de onde nasceu o português.
+
+    As letras das suas cantigas chegaram até nós: foram copiadas em grandes cancioneiros. Já a música dava-se como perdida. Os cancioneiros com notação não sobreviveram, e ninguém sabia como soavam estas canções.
+
+    Em 1990, o investigador norte-americano Harvey Sharrer estudava documentos na Torre do Tombo, o arquivo nacional de Portugal. Na encadernação de um livro do século XVI reparou num pergaminho antigo. Nele estavam sete cantigas de amor de D. Dinis, com letra e música.
+  en: |-
+    King Dinis wrote not only laws but also love songs. He was one of the finest troubadours of his time and wrote in Galician-Portuguese, the language Portuguese grew out of.
+
+    The words of his songs survived: they were copied into large songbooks. But the music was thought to be lost. No songbooks with musical notation had survived, and no one knew how these songs sounded.
+
+    In 1990, the American scholar Harvey Sharrer was studying documents at the Torre do Tombo, Portugal’s national archive. In the binding of a 16th-century book he noticed an old piece of parchment. On it were seven love songs by King Dinis, with words and music.
+  ru: |-
+    Король Диниш писал не только законы, но и песни о любви. Он был одним из лучших поэтов-трубадуров своего времени и сочинял на галисийско-португальском, языке, из которого вырос португальский.
+
+    Слова его песен дошли до нас: их переписали в большие сборники. А музыка считалась потерянной. Сборники с нотами не уцелели, и как звучали эти песни, никто не знал.
+
+    В 1990 году американский исследователь Харви Шаррер разбирал документы в Торре-ду-Томбу, национальном архиве Португалии. В переплёте одной книги XVI века он заметил старый пергамент. На нём оказались семь песен Диниша о любви, со словами и нотами.
+more:
+  pt: |-
+    Como foram parar as canções do rei a uma encadernação? O pergaminho, pele preparada para escrever, era caro e resistente, e os encadernadores aproveitavam muitas vezes manuscritos antigos que já não interessavam a ninguém. Foi assim que uma folha de um cancioneiro do século XIV, onde havia provavelmente muitas mais canções, sobreviveu ao próprio cancioneiro.
+
+    Antes desta descoberta só se conhecia uma folha assim, com música de cantigas profanas nesta língua, com canções de outro poeta, Martim Codax. A folha de Sharrer foi a segunda. Está muito danificada: as margens estão rasgadas, parte das notas apagou-se, e um restauro antigo mal feito acrescentou manchas.
+
+    Em janeiro de 2025, nos 700 anos da morte do rei, músicos em Leiria estudaram a folha durante meses, completaram o que faltava a partir de outra música medieval e tocaram as canções de D. Dinis em concerto. Como soavam de facto, nunca saberemos, mas ninguém tinha chegado tão perto.
+  en: |-
+    How did the king’s songs end up in a binding? Parchment, animal skin prepared for writing, was expensive and tough, and bookbinders often reused old manuscripts nobody wanted anymore. That’s how a leaf from a 14th-century songbook, which probably held many more songs, outlived the songbook itself.
+
+    Before this find, only one such leaf was known, with music for secular songs in this language, and it held songs by another poet, Martim Codax. Sharrer’s leaf was the second. It is badly damaged: the edges are torn, some of the notes have worn away, and a clumsy old restoration added stains.
+
+    In January 2025, for the 700th anniversary of the king’s death, musicians in Leiria studied the leaf for months, filled in what was missing based on other medieval music, and performed King Dinis’s songs in concert. We’ll never know exactly how they sounded, but no one had come this close before.
+  ru: |-
+    Как песни короля попали в переплёт? Пергамент, выделанная кожа, был дорогим и прочным, и переплётчики нередко пускали на обложки старые рукописи, которые уже никому не были нужны. Так лист из сборника XIV века, где, видимо, было гораздо больше песен, пережил сам сборник.
+
+    До этой находки был известен только один такой лист с нотами светских песен на этом языке, с песнями другого поэта, Мартина Кодаша. Лист Шаррера стал вторым. Он сильно повреждён: края оборваны, часть нот стёрлась, а давняя неудачная реставрация добавила пятен.
+
+    В январе 2025 года, к 700-летию смерти короля, музыканты в Лейрии несколько месяцев изучали лист, дополнили недостающее по образцу другой средневековой музыки и впервые исполнили песни Диниша на концерте. Как они звучали на самом деле, мы не узнаем, но ближе к ним никто ещё не подбирался.
+myth:
+  verdict: part
+  statement:
+    pt: A música dos trovadores portugueses medievais não sobreviveu
+    en: No music of Portugal’s medieval troubadours survives
+    ru: Музыка средневековых португальских трубадуров не сохранилась
+  answer:
+    pt: Perdeu-se quase toda, mas em 1990 foram encontradas, na encadernação de um livro, sete cantigas de D. Dinis com música.
+    en: Almost all of it is lost, but in 1990 seven songs by King Dinis, with music, were found in a book binding.
+    ru: Почти вся потеряна, но в 1990 году в переплёте книги нашли семь песен короля Диниша с нотами.
+sources:
+  - title: "Wikipedia: Pergaminho Sharrer"
+    url: https://en.wikipedia.org/wiki/Pergaminho_Sharrer
+    type: reference
+    accessed: 2026-12-22
+  - title: DNoticias / Lusa, 6.01.2025
+    url: https://www.dnoticias.pt/2025/1/6/433215-investigacao-revela-cancoes-de-d-dinis-em-leiria-nos-700-anos-da-morte-do-rei-trovador/
+    type: website
+    accessed: 2026-12-22
+image:
+  file: pergaminho-sharrer-1990.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: sobre um livro encadernado pousa uma folha de pergaminho de bordas rasgadas, com pautas e notas musicais."
+    en: "Blue-and-white azulejo panel: a torn-edged leaf of parchment with staves and musical notes lies on a bound book."
+    ru: "Панно из сине-белых азулежу: на переплетённой книге лежит лист пергамента с рваными краями, нотными линейками и нотами."
+  caption:
+    pt: Folha de pergaminho com música sobre um livro encadernado. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: A parchment leaf with music on a bound book. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Лист пергамента с нотами на переплетённой книге. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: pergaminho-sharrer-1990-detalhe.webp
+  alt:
+    pt: Duas folhas de pergaminho rasgadas, com pautas, notas musicais e letras capitulares vermelhas.
+    en: Two torn parchment leaves with staves, musical notes and red capital letters.
+    ru: Два рваных листа пергамента с нотными линейками, нотами и красными заглавными буквами.
+  caption:
+    pt: "O Pergaminho Sharrer: cantigas de D. Dinis com música, séculos XIII–XIV. Torre do Tombo."
+    en: "The Sharrer Parchment: songs of King Dinis with music, 13th–14th century. Torre do Tombo."
+    ru: "Пергамент Шаррера: песни короля Диниша с нотами, XIII–XIV века. Торре-ду-Томбу."
+  author:
+    pt: Autor desconhecido
+    en: Unknown author
+    ru: Автор неизвестен
+  license: Public domain
+  source_url: https://commons.wikimedia.org/wiki/File:Pergamino_Sharrer.jpg
+  ai: false
+  focus: 50% 50%
+status: ready
+cabinet: pergaminho-sharrer
+published: 2026-12-22
+placeholder: false
+ru_ready: true

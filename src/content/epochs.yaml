@@ -1,6 +1,6 @@
-# Epochs with `mvp: true` and a published story are live: 0, 1, 4, 5, 6, 7 (as of 2026-11-07). Estado Novo (8) is `mvp: true` too but has only
+# Epochs with `mvp: true` and a published story are live: 0, 1, 3, 4, 5, 6, 7 (as of 2026-12-22). Estado Novo (8) is `mvp: true` too but has only
 # draft test cards, so it shows as "Coming soon"; its `placeholder` lists the fields that are still provisional (theme, style, fallback_image).
-# Epochs with `mvp: false` (2, 3, 9) come from docs/design.md section 4.1. Epoch 0 "Before Portugal" (the prologue) has
+# Epochs with `mvp: false` (2, 9) come from docs/design.md section 4.1. Epoch 0 "Before Portugal" (the prologue) has
 # order 0 so that it stands first without renumbering the others: `order` is only a sort key. Epochs without a story have no page yet:
 # they only feed the "Coming soon" tiles on the home page and the "Em breve" neighbours.
 # Names, slugs and years_label of those are real data (placeholder: []), but the Portuguese
@@ -549,17 +549,47 @@
     ru: rozhdenie-korolevstva-i-rekonkista
   order: 3
   years:
-    from: 1139
-    to: 1249
+    from: 1128
+    to: 1383
   name:
     pt: "Nascimento do reino e Reconquista"
     en: "Birth of the Kingdom and the Reconquista"
     ru: "Рождение королевства и Реконкиста"
   years_label:
-    pt: "1139–1249"
-    en: "1139–1249"
-    ru: "1139–1249"
-  mvp: false
+    pt: "1128–1383"
+    en: "1128–1383"
+    ru: "1128–1383"
+  theme:
+    pt: "Cruzados, castelos e uma fronteira"
+    en: "Crusaders, castles and a border"
+    ru: "Крестоносцы, замки и граница"
+  style:
+    bg: "#eeedea"
+    accent: "#24427a"
+    heading_font: var(--font-heading)
+    frame: 1px solid var(--color-line)
+  mvp: true
+  panno:
+    image: nascimento.jpg
+    cols: 9
+    rows: 6
+    share_hook:
+      pt: "de um filho que derrotou o exército da mãe a uma floresta plantada contra a areia"
+      en: "from a son who beat his mother’s army to a forest planted against the sand"
+      ru: "от сына, разбившего войско матери, до леса, который сажали против песка"
+  fallback_image:
+    file: epoca-nascimento-do-reino-e-reconquista.webp
+    alt:
+      pt: "Ilustração ao estilo do azulejo azul e branco: uma catedral românica de torres com ameias no alto de uma colina, ao fundo um castelo, e em primeiro plano uma ponte de pedra sobre o rio, com um cavaleiro de cruz no escudo, peregrinos, uma carroça de bois e lavadeiras na margem."
+      en: "Blue-and-white azulejo-style illustration: a Romanesque cathedral with battlemented towers on a hill, a castle in the distance, and in the foreground a stone bridge over a river, with a knight bearing a cross on his shield, pilgrims, an ox cart and women washing clothes on the bank."
+      ru: "Иллюстрация в духе сине-белого азулежу: романский собор с зубчатыми башнями на холме, вдали замок, на переднем плане каменный мост через реку, всадник с крестом на щите, пилигримы, воловья повозка и женщины, стирающие бельё на берегу."
+    caption:
+      pt: "Ilustração criada por IA a partir da época do Nascimento do reino e Reconquista. Não é uma imagem histórica."
+      en: "AI-generated illustration based on the era of the Birth of the Kingdom and the Reconquista. Not a historical image."
+      ru: "Иллюстрация создана ИИ по мотивам эпохи Рождения королевства и Реконкисты. Не историческое изображение."
+    author: Gemini (AI)
+    license: AI-generated
+    ai: true
   placeholder: []
   intro:
     pt: D. Afonso Henriques pegou em armas contra a própria mãe e tornou-se o

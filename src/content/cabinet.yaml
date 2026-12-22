@@ -367,3 +367,81 @@
     en: Two aviators crossed the ocean with a sailor’s instrument. Look in their flight.
     ru: Двое лётчиков пересекли океан с морским прибором. Ищите в их полёте.
   image: cabinet-shelf/k15-busto.png
+- id: pergaminho-sharrer
+  epoch: nascimento-do-reino-e-reconquista
+  shelf: 1
+  host: obidos-vila-das-rainhas-1282
+  phrase:
+    pt: casou
+    en: married
+    ru: женился
+  occurrence:
+    pt: 1
+    en: 1
+    ru: 1
+  story: pergaminho-sharrer-1990
+  name:
+    pt: Pergaminho Sharrer
+    en: Sharrer Parchment
+    ru: Пергамент Шаррера
+  summary:
+    pt: Pergaminho com sete cantigas de amor de D. Dinis, com letra e música. Encontrado em 1990 na encadernação de outro livro.
+    en: A parchment with seven love songs by King Dinis, words and music. Found in 1990 in the binding of another book.
+    ru: Пергамент с семью песнями короля Диниша о любви, со словами и нотами. Нашли в 1990 году в переплёте другой книги.
+  hint:
+    pt: O rei escrevia sobre o amor. Procure onde ele se casou.
+    en: The king wrote about love. Look where he got married.
+    ru: Король писал о любви. Ищите там, где он женился.
+  image: cabinet-shelf/k16-pergaminho.png
+- id: testamento-afonso-ii-1214
+  epoch: nascimento-do-reino-e-reconquista
+  shelf: 2
+  host: manifestis-probatum-1179
+  phrase:
+    pt: herdeiros
+    en: heirs
+    ru: наследникам
+  occurrence:
+    pt: 1
+    en: 1
+    ru: 1
+  story: testamento-afonso-ii-1214
+  name:
+    pt: Testamento de D. Afonso II
+    en: Will of Afonso II
+    ru: Завещание Афонсу II
+  summary:
+    pt: Testamento de D. Afonso II de 27 de junho de 1214. O primeiro texto português com data certa.
+    en: The will of King Afonso II, dated June 27, 1214. The first Portuguese text with a certain date.
+    ru: Завещание короля Афонсу II от 27 июня 1214 года. Первый португальский текст с точной датой.
+  hint:
+    pt: Os reis pensam nos herdeiros. Procure onde se pagava ao papa.
+    en: Kings think about their heirs. Look where the pope was paid.
+    ru: Короли думают о наследниках. Ищите там, где платили папе.
+  image: cabinet-shelf/k17-testamento.png
+- id: espada-afonso-henriques
+  epoch: nascimento-do-reino-e-reconquista
+  shelf: 3
+  host: sao-mamede-1128
+  phrase:
+    pt: exército
+    en: army
+    ru: войско
+  occurrence:
+    pt: 1
+    en: 1
+    ru: 1
+  story: espada-afonso-henriques-1578
+  name:
+    pt: Espada de D. Afonso Henriques
+    en: Sword of Afonso Henriques
+    ru: Меч Афонсу Энрикеша
+  summary:
+    pt: A espada mostrada durante séculos como a de D. Afonso Henriques. Os historiadores acham que a verdadeira se perdeu em Marrocos em 1578.
+    en: The sword shown for centuries as Afonso Henriques’s. Historians think the real one was lost in Morocco in 1578.
+    ru: Меч, который веками показывали как меч Афонсу Энрикеша. Историки считают, что настоящий пропал в Марокко в 1578 году.
+  hint:
+    pt: O primeiro rei começou com uma batalha. Procure onde ele combateu.
+    en: The first king started with a battle. Look where he fought.
+    ru: Первый король начинал с битвы. Ищите там, где он воевал.
+  image: cabinet-shelf/k18-espada.png

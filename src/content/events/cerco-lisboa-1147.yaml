@@ -1,0 +1,161 @@
+id: cerco-lisboa-1147
+slug:
+  pt: o-ingles-que-se-tornou-bispo-de-lisboa
+  en: the-englishman-who-became-bishop-of-lisbon
+  ru: anglichanin-kotoryy-stal-episkopom-lissabona
+title:
+  pt: O inglês que se tornou bispo de Lisboa
+  en: The Englishman Who Became Bishop of Lisbon
+  ru: Англичанин, который стал епископом Лиссабона
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1147
+place:
+  name:
+    pt: Lisboa
+    en: Lisbon
+    ru: Лиссабон
+  short:
+    pt: Lisboa
+    en: Lisbon
+    ru: Лиссабон
+  lat: 38.7098339
+  lon: -9.1329535
+bridge:
+  name: Sé de Lisboa
+  title:
+    pt: Sé de Lisboa
+    en: Lisbon Cathedral
+    ru: Собор Се в Лиссабоне
+  address: Largo da Sé, Lisboa
+  lat: 38.7098339
+  lon: -9.1329535
+  maps_url: https://www.google.com/maps/place/%D0%A1%D0%BE%D0%B1%D0%BE%D1%80+%D0%9B%D0%B8%D1%81%D1%81%D0%B0%D0%B1%D0%BE%D0%BD%D0%B0/@38.7098381,-9.1355284,17z/data=!3m2!4b1!5s0xd1934773da90589:0x83b300dfb2adff36!4m6!3m5!1s0xd1934773e51dc9b:0x926e1d1ce1b76219!8m2!3d38.7098339!4d-9.1329535!16zL20vMDFmMnp6!18m1!1e1
+  url: https://en.wikipedia.org/wiki/Lisbon_Cathedral
+  note:
+    pt: A catedral começada pouco depois da conquista de 1147, com paredes de ameias que parecem de fortaleza.
+    en: The cathedral begun soon after the city was taken in 1147; its battlemented walls look like a fortress’s.
+    ru: Собор, который начали строить вскоре после взятия города в 1147 году; его стены с зубцами похожи на крепостные.
+area: lisboa
+threads:
+  - poder-e-revolta
+  - mar
+importance: 1
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: Os cruzados conquistaram Lisboa a caminho da Terra Santa.
+  en: Crusaders captured Lisbon on their way to the Holy Land.
+  ru: Крестоносцы захватили Лиссабон по пути в Святую землю.
+seo:
+  title:
+    pt: O bispo inglês · Lisboa, 1147
+    en: The English Bishop · Lisbon, 1147
+    ru: Епископ-англичанин · Лиссабон, 1147
+story:
+  pt: |-
+    Em maio de 1147, partiu de Dartmouth, em Inglaterra, uma frota da Segunda Cruzada: ingleses, escoceses, flamengos, alemães, franceses. Iam para a Terra Santa, mas uma tempestade levou os navios ao Porto. Aí, o bispo da cidade convenceu-os a encontrar-se com D. Afonso Henriques: o rei pedia ajuda para tomar Lisboa, que estava nas mãos dos mouros, e prometia aos guerreiros o saque da cidade.
+
+    Os cruzados aceitaram. O cerco começou a 1 de julho e durou quase quatro meses. A 25 de outubro, os cristãos entraram na cidade.
+
+    A nova Lisboa cristã precisava de um bispo, e o escolhido foi um dos que tinham chegado com a frota, o inglês Gilberto de Hastings. Dirigiu a Igreja da cidade durante quase vinte anos, até 1166. E a frota, com o saque, seguiu na primavera para oriente.
+  en: |-
+    In May 1147, a fleet of the Second Crusade sailed from Dartmouth, England: English, Scots, Flemings, Germans, French. They were bound for the Holy Land, but a storm drove the ships into Porto. There, the city’s bishop persuaded them to meet Afonso Henriques: the king wanted help taking Lisbon, which was held by the Moors, and promised the fighters the plunder of the city.
+
+    The crusaders agreed. The siege began on July 1 and lasted almost four months. On October 25, the Christians entered the city.
+
+    The new Christian Lisbon needed a bishop, and the choice fell on one of the men who had come with the fleet, the Englishman Gilbert of Hastings. He led the city’s church for almost twenty years, until 1166. The fleet, with its plunder, sailed on east in the spring.
+  ru: |-
+    В мае 1147 года из английского Дартмута вышел флот Второго крестового похода: англичане, шотландцы, фламандцы, немцы, французы. Плыли они в Святую землю, но шторм загнал корабли в Порту. Там епископ города уговорил их встретиться с Афонсу Энрикешем: король звал помочь взять Лиссабон, который был в руках мавров, и обещал воинам добычу города.
+
+    Крестоносцы согласились. Осада началась 1 июля и шла почти четыре месяца. 25 октября христиане вошли в город.
+
+    Новому христианскому Лиссабону нужен был епископ, и им стал один из пришедших с флотом, англичанин Гилберт из Гастингса. Он руководил церковью города почти двадцать лет, до 1166 года. А флот, получив добычу, весной поплыл дальше на восток.
+meanwhile:
+  - scope: world
+    year: 1147
+    text:
+      pt: Moscovo é mencionada pela primeira vez numa crónica
+      en: Moscow is mentioned in a chronicle for the first time
+      ru: В летописи впервые упомянута Москва
+    source: https://en.wikipedia.org/wiki/Moscow
+more:
+  pt: |-
+    Porque é que uma frota estrangeira aceitou? Sabemo-lo por uma testemunha. Um dos cruzados, um padre do contingente inglês, contou tudo logo a seguir numa carta, «A conquista de Lisboa». Os ingleses ao início não queriam ficar: cinco anos antes, em 1142, outros cruzados já tinham tentado tomar Lisboa com os portugueses e partido sem nada. Uma parte do contingente recusou mesmo. Os restantes foram convencidos pelo seu chefe, Hervey de Glanvill, e o rei selou o acordo com juramentos e reféns: todo o saque da cidade e o resgate dos prisioneiros ficavam para os cruzados. Para o século XII, um relato tão pormenorizado em primeira mão é raro, e os historiadores ainda hoje reconstroem os acontecimentos a partir dele.
+
+    Os cruzados levaram o saque, e Gilberto ficou. A cidade conquistada precisava da sua própria igreja, e pouco depois começou a construção da Sé. Os tempos eram de guerra, e a catedral saiu parecida com uma fortaleza: paredes grossas, torres com ameias. Está no mesmo lugar há quase novecentos anos, embora os terramotos lhe tenham mudado o aspeto mais de uma vez.
+  en: |-
+    Why did a foreign fleet agree at all? We know from an eyewitness. One of the crusaders, a priest with the English contingent, wrote it all down soon after in a letter, “The Conquest of Lisbon.” At first the English didn’t want to stay: five years earlier, in 1142, other crusaders had tried to take Lisbon with the Portuguese and left empty-handed. Part of the contingent refused outright. The rest were won over by their leader, Hervey de Glanvill, and the king sealed the deal with oaths and hostages: all the plunder of the city and the ransom for prisoners would go to the crusaders. For the 12th century, such a detailed firsthand account is rare, and historians still reconstruct the events from it.
+
+    The crusaders took the plunder, and Gilbert stayed. The conquered city needed its own church, and soon work began on the cathedral, the Sé. These were times of war, and the cathedral came out looking like a fortress: thick walls, towers with battlements. It has stood on the same spot for nearly nine hundred years, though earthquakes have changed its look more than once.
+  ru: |-
+    Почему чужой флот вообще согласился? Об этом знаем от очевидца. Один из крестоносцев, священник из английского отряда, записал всё по горячим следам в письме «О взятии Лиссабона». Англичане сначала не хотели задерживаться: за пять лет до того, в 1142 году, другие крестоносцы уже пытались взять Лиссабон вместе с португальцами и ушли ни с чем. Часть отряда так и отказалась. Остальных уговорил их предводитель Эрви де Гланвиль, а король скрепил договор клятвами и заложниками: вся добыча города и выкуп за пленных доставались крестоносцам. Для XII века такой подробный рассказ из первых рук редкость, и историки до сих пор восстанавливают по нему события.
+
+    Добычу крестоносцы забрали, а Гилберт остался. Взятому городу нужна была своя церковь, и вскоре начали строить собор, Се. Время было военное, и собор вышел похожим на крепость: толстые стены, башни с зубцами. Он стоит на том же месте почти девятьсот лет, хотя землетрясения не раз меняли его облик.
+myth:
+  verdict: myth
+  statement:
+    pt: Lisboa foi conquistada aos mouros só pelos portugueses
+    en: The Portuguese took Lisbon from the Moors on their own
+    ru: Лиссабон у мавров отвоевали одни португальцы
+  answer:
+    pt: O rei foi ajudado por cruzados de Inglaterra, da Flandres e da Alemanha que iam para a Terra Santa. O primeiro bispo da cidade foi um inglês.
+    en: The king was helped by crusaders from England, Flanders and Germany who were sailing to the Holy Land. The city’s first bishop was an Englishman.
+    ru: Королю помогали крестоносцы из Англии, Фландрии и Германии, которые плыли в Святую землю. Первым епископом города стал англичанин.
+sources:
+  - title: "Wikipedia: Gilbert of Hastings"
+    url: https://en.wikipedia.org/wiki/Gilbert_of_Hastings
+    type: reference
+    accessed: 2026-12-22
+  - title: "Wikipedia: Siege of Lisbon"
+    url: https://en.wikipedia.org/wiki/Siege_of_Lisbon
+    type: reference
+    accessed: 2026-12-22
+  - title: De expugnatione Lyxbonensi (trans. C. W. David)
+    url: https://sourcebooks.web.fordham.edu/Halsall/source/cap-lisbon.asp
+    type: website
+    accessed: 2026-12-22
+  - title: "Wikipedia: Lisbon Cathedral"
+    url: https://en.wikipedia.org/wiki/Lisbon_Cathedral
+    type: reference
+    accessed: 2026-12-22
+  - title: "Visit Portugal: Sé de Lisboa"
+    url: https://www.visitportugal.com/pt-pt/content/se-catedral-de-lisboa
+    type: website
+    accessed: 2026-12-22
+image:
+  file: cerco-lisboa-1147.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: navios com cruzes nas velas diante de uma cidade amuralhada num monte com um castelo; na margem, um frade com um livro, um cruzado de cruz no peito, homens a descarregar caixas e cavaleiros com o exército."
+    en: "Blue-and-white azulejo panel: ships with crosses on their sails before a walled hill town with a castle; on the shore a friar holding a book, a crusader with a cross on his chest, men unloading crates, and mounted knights with the army."
+    ru: "Панно из сине-белых азулежу: корабли с крестами на парусах перед городом за стенами на холме с замком; на берегу монах с книгой, крестоносец с крестом на груди, люди разгружают ящики, а рядом всадники и войско."
+  caption:
+    pt: A frota dos cruzados diante de Lisboa, 1147. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: The crusader fleet before Lisbon, 1147. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Флот крестоносцев перед Лиссабоном, 1147 год. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: cerco-lisboa-1147-detalhe.webp
+  alt:
+    pt: "Pintura: torre de assalto de madeira junto às muralhas de Lisboa, naus no rio e o castelo no alto da colina."
+    en: "Painting: a wooden siege tower by the walls of Lisbon, ships on the river and the castle on the hill."
+    ru: "Картина: деревянная осадная башня у стен Лиссабона, корабли на реке и замок на холме."
+  caption:
+    pt: A conquista de Lisboa em 1147, quadro de Roque Gameiro (Quadros da História de Portugal, 1917).
+    en: The conquest of Lisbon in 1147, painting by Roque Gameiro (Quadros da História de Portugal, 1917).
+    ru: Взятие Лиссабона в 1147 году, картина Роке Гамейру («Картины из истории Португалии», 1917).
+  author: Roque Gameiro
+  license: Public domain
+  source_url: https://commons.wikimedia.org/wiki/File:Conquista_de_Lisboa_(Roque_Gameiro,_Quadros_da_História_de_Portugal,_1917).png
+  ai: false
+  focus: 50% 50%
+related:
+  - cruz-de-cristo-1420
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true

@@ -1,0 +1,138 @@
+id: espada-afonso-henriques-1578
+slug:
+  pt: a-espada-com-que-o-primeiro-rei-nao-combateu
+  en: the-sword-the-first-king-never-fought-with
+  ru: mech-kotorym-ne-srazhalsya-pervyy-korol
+title:
+  pt: A espada com que o primeiro rei não combateu
+  en: The Sword the First King Never Fought With
+  ru: Меч, которым не сражался первый король
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1578
+place:
+  name:
+    pt: Porto, Museu Militar
+    en: Porto, Military Museum
+    ru: Порту, Военный музей
+  short:
+    pt: Porto
+    en: Porto
+    ru: Порту
+  lat: 41.1455784
+  lon: -8.5950102
+bridge:
+  name: Museu Militar do Porto
+  title:
+    pt: Museu Militar do Porto
+    en: Military Museum of Porto
+    ru: Военный музей Порту
+  address: Rua do Heroísmo 329, Porto
+  lat: 41.1455784
+  lon: -8.5950102
+  maps_url: https://www.google.com/maps/place/Museu+Militar+do+Porto/@41.1455784,-8.5950102,17z
+  url: https://en.wikipedia.org/wiki/Museu_Militar_do_Porto
+  note:
+    pt: No museu guarda-se a espada que durante séculos foi tida como a de D. Afonso Henriques.
+    en: The museum keeps the sword that for centuries was believed to be Afonso Henriques’s.
+    ru: В музее хранится меч, который веками считали мечом Афонсу Энрикеша.
+threads:
+  - poder-e-revolta
+importance: 2
+label: debated
+min_age: all
+sensitive: false
+hook:
+  pt: O Porto guarda a espada do primeiro rei; a verdadeira, dizem, perdeu-se.
+  en: Porto keeps the first king’s sword; historians say the real one vanished.
+  ru: "Порту хранит меч первого короля, но историки считают: настоящий пропал."
+story:
+  pt: |-
+    A espada de D. Afonso Henriques era guardada como relíquia pelos cónegos do Mosteiro de Santa Cruz, em Coimbra, junto ao túmulo do rei.
+
+    Em 1578, D. Sebastião preparava a expedição a Marrocos e pediu ao mosteiro a espada do fundador do país. Queria ir para a batalha com a espada do primeiro rei. Em Alcácer Quibir, o exército português foi derrotado, e o próprio D. Sebastião desapareceu.
+
+    Segundo o historiador Jorge de Alarcão, com o rei desapareceu também a espada. Os cónegos, diz ele, não quiseram admitir a perda e contavam que D. Sebastião a tinha esquecido no navio e não a levara para a batalha. E no mosteiro voltou a haver uma «espada de D. Afonso Henriques».
+  en: |-
+    The canons of the Monastery of Santa Cruz in Coimbra kept Afonso Henriques’s sword as a relic, next to the king’s tomb.
+
+    In 1578, King Sebastian was preparing his expedition to Morocco and asked the monastery for the sword of the country’s founder. He wanted to go into battle with the first king’s sword. At Alcácer Quibir the Portuguese army was crushed, and Sebastian himself vanished.
+
+    According to historian Jorge de Alarcão, the sword vanished along with the king. The canons, he says, didn’t want to admit the loss and claimed Sebastian had left the sword on his ship and never took it into battle. And the monastery once again had an “Afonso Henriques sword.”
+  ru: |-
+    Меч Афонсу Энрикеша монахи монастыря Санта-Круш в Коимбре хранили как святыню, рядом с гробницей короля.
+
+    В 1578 году король Себастьян собрался в поход в Марокко и попросил у монастыря меч основателя страны. Он хотел идти в бой с мечом первого короля. Под Алкасер-Кибиром португальская армия была разбита, а сам Себастьян пропал.
+
+    По мнению историка Жоржи де Аларкана, вместе с королём пропал и меч. Монахи, считает он, не хотели признавать потерю и рассказывали, что Себастьян забыл меч на корабле и в бой его не брал. А в монастыре снова появился «меч Афонсу Энрикеша».
+more:
+  pt: |-
+    Essa espada está hoje no Museu Militar do Porto. Em 2023 a sua autenticidade foi posta em causa. O historiador Mário Barroca mostrou que a lâmina não pode ser do século XII: espadas assim fizeram-se mais tarde. Alarcão considera que é uma substituta, feita no lugar da perdida, e para ele a questão está encerrada.
+
+    No museu não está, portanto, a espada do rei, mas uma espada sobre o rei. E isso não é pouco. Foi guardada, mostrada e venerada durante quatrocentos anos, porque o país precisava da espada do fundador. A verdadeira, se Alarcão tiver razão, está algures nas areias de Marrocos, junto do rei por quem Portugal esperou ainda muito tempo.
+  en: |-
+    That sword is now in the Military Museum of Porto. In 2023 its authenticity was called into question. Historian Mário Barroca showed the blade can’t date from the 12th century: swords like it were made later. Alarcão believes it’s a replacement made for the lost one, and for him the question is settled.
+
+    So the museum holds not the king’s sword but a sword about the king. That’s no small thing. It was kept, shown and revered for four hundred years because the country needed its founder’s sword. The real one, if Alarcão is right, lies somewhere in the sands of Morocco, near the king Portugal kept waiting for long afterward.
+  ru: |-
+    Этот меч сегодня хранится в Военном музее Порту. В 2023 году о нём заспорили. Историк Мариу Барроса показал, что XII веком клинок датировать нельзя: такие мечи делали позже. Аларкан считает, что это замена, которую сделали вместо пропавшего, и спор о подлинности для него закрыт.
+
+    Выходит, что в музее не меч короля, а меч о короле. Но и это немало. Его хранили, показывали и почитали четыреста лет, потому что стране был нужен меч основателя. А настоящий, если Аларкан прав, лежит где-то в песках Марокко, рядом с королём, которого Португалия потом ещё долго ждала назад.
+myth:
+  verdict: part
+  statement:
+    pt: A espada do primeiro rei de Portugal está num museu
+    en: The sword of Portugal’s first king is in a museum
+    ru: Меч первого короля Португалии хранится в музее
+  answer:
+    pt: No Museu Militar do Porto há uma espada com esse nome, mas os historiadores acham que foi feita mais tarde e que a verdadeira se perdeu em 1578.
+    en: Porto’s Military Museum has a sword by that name, but historians think it was made later and the real one was lost in 1578.
+    ru: В Военном музее Порту есть меч, который так называют, но историки считают, что его сделали позже, а настоящий пропал в 1578 году.
+sources:
+  - title: Forbes Portugal, "Há um novo mito ligado a Alcácer Quibir"
+    url: https://www.forbespt.com/ha-um-novo-mito-ligado-a-alcacer-quibir-historiador-revela-qual-e
+    type: website
+    accessed: 2026-12-22
+  - title: "Wikipedia: Museu Militar do Porto"
+    url: https://en.wikipedia.org/wiki/Museu_Militar_do_Porto
+    type: reference
+    accessed: 2026-12-22
+image:
+  file: espada-afonso-henriques-1578.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: uma espada de punho cruciforme pousada sobre uma almofada bordada com borlas."
+    en: "Blue-and-white azulejo panel: a sword with a cross-shaped hilt lying on an embroidered cushion with tassels."
+    ru: "Панно из сине-белых азулежу: меч с крестовидной рукоятью лежит на вышитой подушке с кистями."
+  caption:
+    pt: Espada sobre uma almofada. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: A sword on a cushion. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Меч на подушке. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: espada-afonso-henriques-1578-detalhe.webp
+  alt:
+    pt: Gravura de uma espada medieval de lâmina longa e guarda curva, com a legenda «Espada del-rei D. Affonso Henriques».
+    en: An engraving of a medieval sword with a long blade and curved guard, captioned “Espada del-rei D. Affonso Henriques.”
+    ru: "Гравюра: средневековый меч с длинным клинком и изогнутой гардой, подпись «Espada del-rei D. Affonso Henriques»."
+  caption:
+    pt: A espada atribuída a D. Afonso Henriques, gravura do «Archivo Pittoresco», 1861.
+    en: The sword attributed to Afonso Henriques, engraving in the “Archivo Pittoresco,” 1861.
+    ru: Меч, приписываемый Афонсу Энрикешу, гравюра из «Archivo Pittoresco», 1861.
+  author:
+    pt: Autor desconhecido
+    en: Unknown author
+    ru: Автор неизвестен
+  license: Public domain
+  source_url: https://commons.wikimedia.org/wiki/File:Espada_del-rei_D._Affonso_Henriques_-_Archivo_Pittoresco_(Tomo_IV,_n.º_32).png
+  ai: false
+  focus: 50% 40%
+related:
+  - falsos-sebastiao
+status: ready
+cabinet: espada-afonso-henriques
+published: 2026-12-22
+placeholder: false
+ru_ready: true

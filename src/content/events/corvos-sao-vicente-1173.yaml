@@ -1,0 +1,146 @@
+id: corvos-sao-vicente-1173
+slug:
+  pt: dois-corvos-no-brasao-de-lisboa
+  en: two-ravens-on-lisbons-coat-of-arms
+  ru: dva-vorona-na-gerbe-lissabona
+title:
+  pt: Dois corvos no brasão de Lisboa
+  en: Two Ravens on Lisbon’s Coat of Arms
+  ru: Два ворона на гербе Лиссабона
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1173
+place:
+  name:
+    pt: Lisboa
+    en: Lisbon
+    ru: Лиссабон
+  short:
+    pt: Lisboa
+    en: Lisbon
+    ru: Лиссабон
+  lat: 38.7098339
+  lon: -9.1329535
+bridge:
+  name: Sé de Lisboa
+  title:
+    pt: Sé de Lisboa
+    en: Lisbon Cathedral
+    ru: Собор Се в Лиссабоне
+  address: Largo da Sé, Lisboa
+  lat: 38.7098339
+  lon: -9.1329535
+  maps_url: https://www.google.com/maps/place/%D0%A1%D0%BE%D0%B1%D0%BE%D1%80+%D0%9B%D0%B8%D1%81%D1%81%D0%B0%D0%B1%D0%BE%D0%BD%D0%B0/@38.7098381,-9.1355284,17z/data=!3m2!4b1!5s0xd1934773da90589:0x83b300dfb2adff36!4m6!3m5!1s0xd1934773e51dc9b:0x926e1d1ce1b76219!8m2!3d38.7098339!4d-9.1329535!16zL20vMDFmMnp6!18m1!1e1
+  url: https://en.wikipedia.org/wiki/Lisbon_Cathedral
+  note:
+    pt: Na Sé guardam-se as relíquias de São Vicente, trazidas em 1173; a barca dos corvos está nos brasões da cidade.
+    en: The cathedral keeps Saint Vincent’s relics, brought in 1173; the boat and ravens are on the city’s arms.
+    ru: В соборе хранятся мощи святого Висенте, привезённые в 1173 году; лодку с воронами видно на гербах города.
+area: lisboa
+threads:
+  - gente-como-nos
+importance: 2
+label: legend
+min_age: all
+sensitive: false
+hook:
+  pt: "Diz a lenda: dois corvos seguiram a barca da bandeira de Lisboa."
+  en: Legend says two ravens followed the boat on Lisbon’s flag.
+  ru: По легенде, два ворона плыли за лодкой, которая теперь на флаге Лиссабона.
+story:
+  pt: |-
+    São Vicente era um diácono de Saragoça e morreu em Valência no início do século IV. Segundo a tradição, o seu corpo foi lançado às feras, mas os corvos não deixavam ninguém aproximar-se dele. Mais tarde, cristãos levaram as relíquias para longe dos mouros e enterraram-nas num cabo no sudoeste da Península. O cabo chama-se, por isso, São Vicente.
+
+    Quando Lisboa se tornou cristã, D. Afonso Henriques quis trazer as relíquias para a capital. Em 1173, a barca que as transportava chegou a Lisboa. A lenda acrescenta que foram corvos a voar em círculo que indicaram o túmulo no cabo, e que dois corvos acompanharam a barca durante toda a viagem.
+
+    Foi assim que São Vicente se tornou padroeiro de Lisboa, e a barca com dois corvos entrou no brasão da cidade.
+  en: |-
+    Saint Vincent was a deacon from Zaragoza who died in Valencia in the early 4th century. According to tradition, his body was thrown out for wild animals to eat, but ravens kept everyone away from it. Later, Christians carried the relics away from the Moors and buried them on a cape in the southwest of Iberia. That’s why the cape is called São Vicente.
+
+    When Lisbon became Christian, Afonso Henriques wanted the relics brought to the capital. In 1173, the boat carrying them arrived in Lisbon. The legend adds that circling ravens pointed out the grave on the cape, and that two ravens followed the boat the whole way.
+
+    That is how Saint Vincent became Lisbon’s patron saint, and the boat with two ravens went into the city’s coat of arms.
+  ru: |-
+    Святой Висенте был диаконом из Сарагосы и погиб в Валенсии в начале IV века. По преданию, его тело бросили на съедение зверям, но вороны не подпускали к нему никого. Позже христиане увезли мощи от мавров и похоронили их на мысе на юго-западе Иберии. Мыс так и называется: Сан-Висенти.
+
+    Когда Лиссабон стал христианским, Афонсу Энрикеш захотел перенести мощи в столицу. В 1173 году лодка с ними пришла в Лиссабон. Легенда добавляет, что место погребения на мысе указали кружившие вороны, а два ворона летели за лодкой весь путь.
+
+    Так святой Висенте стал покровителем Лиссабона, а лодка с двумя воронами вошла в герб города.
+meanwhile:
+  - scope: world
+    year: 1173
+    text:
+      pt: Em Pisa começou a construção do campanário, a famosa torre inclinada
+      en: In Pisa, work began on the bell tower that would become the Leaning Tower
+      ru: В Пизе начали строить колокольню, ту самую падающую башню
+    source: https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa
+more:
+  pt: |-
+    As relíquias foram primeiro colocadas na igreja de Santa Justa. Mais tarde passaram para a Sé, e isso salvou-as: Santa Justa foi destruída pelo terramoto de 1755, e as relíquias continuam guardadas na catedral.
+
+    Entretanto, a cidade apaixonou-se por outro santo, António, que nasceu em Lisboa, e a sua festa a 13 de junho tornou-se a grande festa da cidade. Mas o padroeiro oficial de Lisboa continua a ser Vicente. A sua barca com dois corvos vê-se na bandeira e no brasão da cidade e em sinais municipais por toda a Lisboa.
+  en: |-
+    The relics were first placed in the church of Santa Justa. Later they were moved to the cathedral, the Sé, and that saved them: Santa Justa was destroyed in the 1755 earthquake, while the relics are still kept in the cathedral today.
+
+    Meanwhile, the city fell in love with another saint, Anthony, who was born in Lisbon, and his feast on June 13 became the city’s biggest festival. But Lisbon’s official patron is still Vincent. His boat with two ravens can be seen on the city’s flag and coat of arms and on municipal signs all over Lisbon.
+  ru: |-
+    Мощи сначала положили в церкви Санта-Жушта. Позже их перенесли в собор, Се, и это их спасло: Санта-Жушту разрушило землетрясение 1755 года, а мощи в соборе хранятся и сегодня.
+
+    Город тем временем полюбил другого святого, Антония, который родился в Лиссабоне, и его праздник 13 июня стал главным праздником города. Но официальный покровитель Лиссабона по-прежнему Висенте. Его лодку с двумя воронами можно увидеть на флаге и гербе города и на городских знаках по всему Лиссабону.
+myth:
+  verdict: myth
+  statement:
+    pt: O padroeiro principal de Lisboa é Santo António
+    en: Saint Anthony is Lisbon’s main patron saint
+    ru: Главный покровитель Лиссабона — Святой Антоний
+  answer:
+    pt: O padroeiro oficial da cidade é São Vicente. A sua barca com dois corvos está no brasão de Lisboa; António é apenas o mais querido.
+    en: The city’s official patron is Saint Vincent. His boat with two ravens is on Lisbon’s coat of arms; Anthony is just the best loved.
+    ru: Официальный покровитель города — святой Висенте. Его лодка с двумя воронами на гербе Лиссабона, а Антоний просто самый любимый.
+sources:
+  - title: Visit Lisboa, "Uma barca e dois corvos"
+    url: https://www.visitlisboa.com/pt-pt/artigos/uma-barca-e-dois-corvos-sao-vicente-o-antigo-padroeiro-de-lisboa
+    type: website
+    accessed: 2026-12-22
+  - title: Infopédia, Lenda dos Corvos de S. Vicente
+    url: https://www.infopedia.pt/artigos/$lenda-dos-corvos-de-s.-vicente
+    type: website
+    accessed: 2026-12-22
+  - title: DN, "Quem é o padroeiro de Lisboa"
+    url: https://www.dn.pt/local/quem-e-o-padroeiro-de-lisboa-o-popular-santo-antonio-ou-o-discreto-sao-vicente-16502919.html
+    type: website
+    accessed: 2026-12-22
+image:
+  file: corvos-sao-vicente-1173.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: um barco à vela com um relicário, dois frades e remadores; um corvo pousado na popa e outro a voar; à esquerda, falésias com uma capela no cimo e, ao fundo, um castelo num cabo."
+    en: "Blue-and-white azulejo panel: a sailing boat carrying a reliquary, two friars and rowers; one raven perches on the stern and another flies beside it; on the left are cliffs with a chapel on top, and a castle stands on a headland in the distance."
+    ru: "Панно из сине-белых азулежу: парусная лодка с ковчегом для мощей, двумя монахами и гребцами; один ворон сидит на корме, другой летит рядом; слева скалы с часовней наверху, вдали на мысу замок."
+  caption:
+    pt: A barca com as relíquias de São Vicente e dois corvos, 1173 (lenda). Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: The boat with the relics of Saint Vincent and two ravens, 1173 (legend). Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Лодка с мощами святого Висенте и два ворона, 1173 год (легенда). Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: corvos-sao-vicente-1173-detalhe.webp
+  alt:
+    pt: "Brasão de Lisboa: barca com dois corvos sobre ondas verdes e prateadas, sob uma coroa mural."
+    en: "The coat of arms of Lisbon: a boat with two ravens above green and silver waves, under a mural crown."
+    ru: "Герб Лиссабона: лодка с двумя воронами над зелёно-серебряными волнами, под короной в виде стены."
+  caption:
+    pt: "Brasão da cidade de Lisboa: a barca e os dois corvos."
+    en: "The coat of arms of the city of Lisbon: the boat and the two ravens."
+    ru: "Герб города Лиссабона: лодка и два ворона."
+  author: "Sérgio Horta (vetorização: GumSkyl)"
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  source_url: https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Lisbon.svg
+  ai: false
+  focus: 50% 40%
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true

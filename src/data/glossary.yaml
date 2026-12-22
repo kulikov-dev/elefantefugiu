@@ -513,3 +513,69 @@
   text:
     ru: "Выступ крепостной стены в форме угла или пятиугольника, с которого простреливали подступы к стене. Из таких выступов крепости Эльваша складываются в звезду."
     en: "A projecting angle of a fortress wall, shaped like a corner or a pentagon, from which the approaches to the wall were covered by fire. In Elvas such projections make the forts into a star."
+
+- id: mihrab
+  term: mihrab
+  inline: false
+  name: { ru: михраб, en: mihrab }
+  forms:
+    ru: [михраб*]
+    en: [mihrab*]
+  text:
+    ru: "Ниша в стене мечети, которая указывает, в какую сторону Мекка, и в ту сторону молятся. В Мертоле она уцелела внутри церкви, под слоем штукатурки."
+    en: "A niche in the wall of a mosque that shows the direction of Mecca, the way worshippers face to pray. In Mértola it survived inside the church, under a layer of plaster."
+
+- id: trovador
+  term: trovador
+  inline: true
+  name: { ru: трубадур, en: troubadour }
+  forms:
+    ru: [трубадур*]
+    en: [troubadour*]
+  text:
+    ru: "Средневековый поэт и певец, который сочинял стихи и музыку к ним, чаще всего о любви. Король Диниш был одним из лучших трубадуров на галисийско-португальском языке."
+    en: "A medieval poet and singer who wrote verses and the music for them, most often about love. King Dinis was one of the finest troubadours writing in Galician-Portuguese."
+
+- id: pergaminho
+  term: pergaminho
+  inline: false
+  name: { ru: пергамент, en: parchment }
+  forms:
+    ru: [пергамент*]
+    en: [parchment*]
+  text:
+    ru: "Выделанная кожа, на которой писали до бумаги. Дорогой и прочный материал: старые рукописи нередко пускали на переплёты, и так до нас дошли песни короля Диниша."
+    en: "Animal skin prepared for writing, used before paper. It was costly and tough, and old manuscripts were often reused in bindings, which is how King Dinis’s songs reached us."
+
+- id: riba-coa
+  term: Riba-Côa
+  inline: false
+  name: { ru: Риба-Коа, en: Riba-Côa }
+  forms:
+    ru: [Риба-Коа]
+    en: [Riba-Côa]
+  text:
+    ru: "Земли за рекой Коа на востоке Португалии, с замками вроде Сабугала. До 1297 года они были кастильскими, по договору в Альканьисесе отошли к Португалии и остались португальскими."
+    en: "The lands beyond the Côa River in eastern Portugal, with castles such as Sabugal. They were Castilian until 1297, when the Treaty of Alcañices gave them to Portugal for good."
+
+- id: ordem-de-santiago
+  term: Ordem de Santiago
+  inline: true
+  name: { ru: орден Сантьяго, en: Order of Santiago }
+  forms:
+    ru: [орден Сантьяго, ордена Сантьяго, ордену Сантьяго, орденом Сантьяго]
+    en: [Order of Santiago]
+  text:
+    ru: "Рыцарский и монашеский орден, основанный в XII веке в Испании. Его рыцари воевали с маврами на Пиренейском полуострове, в Португалии им отдали Мертолу и много земель на юге."
+    en: "A military and religious order founded in 12th-century Spain. Its knights fought the Moors on the Iberian Peninsula, and in Portugal it received Mértola and many lands in the south."
+
+- id: cruzados
+  term: cruzados
+  inline: false
+  name: { ru: крестоносцы, en: crusaders }
+  forms:
+    ru: [крестонос*]
+    en: [crusader*]
+  text:
+    ru: "Участники крестовых походов, которые шли воевать за христианскую веру. В 1147 году крестоносцы по пути в Святую землю помогли Афонсу Энрикешу взять Лиссабон."
+    en: "Participants in the crusades, who set out to fight for the Christian faith. In 1147, crusaders on their way to the Holy Land helped Afonso Henriques take Lisbon."

@@ -1,0 +1,151 @@
+id: nazare-fuas-roupinho-1182
+slug:
+  pt: o-cavaleiro-travado-a-beira-da-falesia
+  en: the-knight-stopped-at-the-edge-of-the-cliff
+  ru: rytsar-kotorogo-ostanovili-na-krayu-skaly
+title:
+  pt: O cavaleiro travado à beira da falésia
+  en: The Knight Stopped at the Edge of the Cliff
+  ru: Рыцарь, которого остановили на краю скалы
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1182
+place:
+  name:
+    pt: Nazaré, Sítio
+    en: Nazaré, the Sítio
+    ru: Назаре, Ситиу
+  short:
+    pt: Nazaré
+    en: Nazaré
+    ru: Назаре
+  lat: 39.6046413
+  lon: -9.0760075
+bridge:
+  name: Ermida da Memória
+  title:
+    pt: Ermida da Memória
+    en: Ermida da Memória (Chapel of Remembrance)
+    ru: Часовня Эрмида-да-Мемория
+  address: Sítio, Nazaré
+  lat: 39.6046413
+  lon: -9.0760075
+  maps_url: https://www.google.com/maps/place/Chapel+of+the+Miracle's+Memory/@39.5940681,-9.0793334,16z/data=!4m6!3m5!1s0xd18a9bf738e0ee9:0xda24126744c5d94d!8m2!3d39.6046413!4d-9.0760075!16s%2Fg%2F121slkvp!18m1!1e1
+  url: https://en.wikipedia.org/wiki/Ermida_da_Mem%C3%B3ria_da_Nazar%C3%A9
+  note:
+    pt: Capela à beira da falésia sobre a praia da Nazaré, onde, diz a lenda, parou o cavalo de Fuas Roupinho.
+    en: A tiny chapel at the edge of the cliff above Nazaré’s beach, where, legend says, Fuas Roupinho’s horse stopped.
+    ru: Крошечная часовня на краю обрыва над пляжем Назаре, на том месте, где, по легенде, остановился конь Фуаша Роупинью.
+area: nazare
+threads:
+  - gente-como-nos
+  - mar
+importance: 2
+label: legend
+min_age: all
+sensitive: false
+hook:
+  pt: Sobre a praia das ondas recorde, Nossa Senhora travou um cavalo.
+  en: Above the record-wave beach, Our Lady stopped a knight’s horse.
+  ru: Над пляжем рекордных волн Дева Мария остановила коня рыцаря у обрыва.
+story:
+  pt: |-
+    D. Fuas Roupinho existiu mesmo: foi alcaide do castelo de Porto de Mós no tempo de D. Afonso Henriques. Tudo o resto é lenda.
+
+    Na manhã de 14 de setembro de 1182, andava à caça junto ao mar e perseguiu um veado. Havia nevoeiro, e o cavaleiro não viu que o veado corria para uma falésia de cerca de cem metros. O veado saltou para o abismo. No último instante, Fuas pediu ajuda a Nossa Senhora, e o cavalo parou mesmo à beira.
+
+    O cavaleiro reconheceu o lugar: ali perto, numa gruta sobre o mar, havia uma pequena imagem de Nossa Senhora venerada pelos pastores da zona. Em agradecimento, mandou lá construir uma capela. Aquela ponta de rocha ainda hoje se chama Bico do Milagre.
+  en: |-
+    Dom Fuas Roupinho was a real man: commander of the castle of Porto de Mós under Afonso Henriques. Everything else is legend.
+
+    On the morning of September 14, 1182, he was hunting near the sea and chased a deer. There was fog, and the knight didn’t see that the deer was running toward a cliff about a hundred meters high. The deer leaped into the void. At the last moment Fuas prayed to the Virgin Mary, and his horse stopped right at the edge.
+
+    The knight recognized the place: nearby, in a cave above the sea, stood a small statue of Our Lady that the local shepherds venerated. In gratitude, he built a chapel there. That point of rock is still called Bico do Milagre, the Point of the Miracle.
+  ru: |-
+    Дон Фуаш Роупинью был реальным человеком, комендантом замка Порту-де-Мош при Афонсу Энрикеше. Всё остальное легенда.
+
+    Утром 14 сентября 1182 года он охотился у моря и погнался за оленем. Был туман, и рыцарь не видел, что олень бежит к обрыву высотой около ста метров. Олень прыгнул в пропасть. В последний миг Фуаш взмолился Деве Марии, и конь встал на самом краю.
+
+    Рыцарь узнал место: рядом в пещере над морем стояла маленькая статуя Богоматери, которую почитали местные пастухи. В благодарность он построил там часовню. Этот выступ скалы и сегодня называют Мысом Чуда.
+meanwhile:
+  - scope: world
+    year: 1182
+    text:
+      pt: Por esses anos nasceu em Itália Francisco de Assis
+      en: Around this time, Francis of Assisi was born in Italy
+      ru: Примерно в эти годы в Италии родился Франциск Ассизский
+    source: https://en.wikipedia.org/wiki/Francis_of_Assisi
+more:
+  pt: |-
+    A imagem tem a sua própria lenda, ainda mais antiga. Dizia-se que viera de Nazaré, na Palestina, e que em 711, quando os mouros derrotaram o exército visigodo, o frade Romano fugiu com ela para a costa do oceano e a escondeu numa gruta sobre o mar. De Nazaré veio o nome da vila.
+
+    A capela de Fuas, a Ermida da Memória, continua à beira da falésia. Ao lado, mostram na pedra uma marca a que chamam a pegada do cavalo. Os peregrinos vieram aqui durante séculos, e à volta do santuário cresceu uma povoação. E lá em baixo, sob a falésia, está hoje a grande atração da Nazaré, de outro género: no inverno levantam-se aqui ondas gigantes que atraem surfistas de todo o mundo.
+  en: |-
+    The statue has its own legend, even older. It was said to have come from Nazareth, and in 711, when the Moors defeated the Visigothic army, a friar named Romano fled with it to the ocean shore and hid it in a cave above the sea. From Nazareth came the town’s name, Nazaré.
+
+    Fuas’s chapel, the Ermida da Memória, the “Chapel of Remembrance,” still stands at the edge of the cliff. Next to it, people point to a mark in the rock they call the horse’s hoofprint. Pilgrims came here for centuries, and a town grew up around the shrine. And down below the cliff today is Nazaré’s big attraction of a different kind: in winter, giant waves rise here, drawing surfers from all over the world.
+  ru: |-
+    У статуи своя легенда, ещё старше. Говорили, что её привезли из Назарета, а в 711 году, когда мавры разбили войско вестготов, монах Романо бежал с ней на берег океана и спрятал в пещере над морем. От Назарета и пошло имя города, Назаре.
+
+    Часовня Фуаша, Эрмида-да-Мемория, «Часовня памяти», стоит на краю обрыва до сих пор. Рядом показывают в камне отметину, которую называют следом конского копыта. Паломники шли сюда веками, и вокруг святилища вырос городок. А внизу под скалой сегодня главная достопримечательность Назаре другого рода: зимой здесь встают гигантские волны, на которые приезжают сёрферы со всего мира.
+myth:
+  verdict: fact
+  statement:
+    pt: A Nazaré tem o nome de Nazaré, na Palestina
+    en: Nazaré is named after Nazareth
+    ru: Город Назаре назван в честь Назарета
+  answer:
+    pt: Segundo a tradição, a imagem de Nossa Senhora veio de Nazaré, e foi dela que a vila recebeu o nome.
+    en: According to tradition, the statue of Our Lady came from Nazareth, and the town took its name from it.
+    ru: По преданию, статую Богоматери привезли из Назарета, и от неё город получил своё имя.
+sources:
+  - title: "Wikipedia: Legend of Nazaré"
+    url: https://en.wikipedia.org/wiki/Legend_of_Nazar%C3%A9
+    type: reference
+    accessed: 2026-12-22
+  - title: "Wikipedia: Ermida da Memória"
+    url: https://en.wikipedia.org/wiki/Ermida_da_Mem%C3%B3ria_da_Nazar%C3%A9
+    type: reference
+    accessed: 2026-12-22
+  - title: "Wikipedia: Sanctuary of Our Lady of Nazaré"
+    url: https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Nazar%C3%A9
+    type: reference
+    accessed: 2026-12-22
+  - title: "Infopédia: Nazaré"
+    url: https://www.infopedia.pt/$nazare
+    type: website
+    accessed: 2026-12-22
+image:
+  file: nazare-fuas-roupinho-1182.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: um cavaleiro de capa num cavalo empinado à beira de uma falésia, um veado a saltar para o vazio, Nossa Senhora com o Menino numa nuvem de raios no céu e, em baixo, o mar com ondas e a praia."
+    en: "Blue-and-white azulejo panel: a cloaked knight on a rearing horse at the edge of a cliff, a deer leaping into the void, Our Lady with the Child in a burst of rays in the sky, and the sea with surf and the beach below."
+    ru: "Панно из сине-белых азулежу: рыцарь в плаще на вставшем на дыбы коне на краю обрыва, олень прыгает в пустоту, в небе в сиянии лучей Богоматерь с младенцем, а внизу море с волнами и пляж."
+  caption:
+    pt: O cavaleiro, o veado e Nossa Senhora, 1182 (lenda). Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: The knight, the deer and Our Lady, 1182 (legend). Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Рыцарь, олень и Богоматерь, 1182 год (легенда). Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: nazare-fuas-roupinho-1182-detalhe.webp
+  alt:
+    pt: Pequena capela branca com portal de azulejos azuis e telhado de azulejo.
+    en: A small white chapel with a blue-tile doorway and a tiled roof.
+    ru: Маленькая белая часовня с синим изразцовым порталом и изразцовой крышей.
+  caption:
+    pt: A Ermida da Memória, na Nazaré.
+    en: The Ermida da Memória, Nazaré.
+    ru: Эрмида-да-Мемория в Назаре.
+  author: GualdimG
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  source_url: https://commons.wikimedia.org/wiki/File:Ermida_da_Memória_Nazaré_06.jpg
+  ai: false
+  focus: 50% 50%
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true
