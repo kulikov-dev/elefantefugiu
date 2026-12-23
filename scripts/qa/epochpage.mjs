@@ -40,12 +40,12 @@ const open = async (path, { width = 1280, height = 800, js = true } = {}) => {
 
 // ---------- 1. Years on the scale ----------
 if (want('years')) {
-  // The year on the scale is the year_scale text of the story in the language when the data has one ("séc. XVIII"), else a four-digit year.
+  // The year on the scale is the year_scale text of the story in the language when the data has one ("séc. XVIII"), else a year (a year before the common era carries its mark: "139 BC").
   const yearIsRight = (r, lang) => {
     const e = byId(r.id);
     // A story told in "years ago" (the prologue) has the scale text made from its count: "150 million years ago".
     const scale = e?.year_scale?.[lang]?.trim() || (e?.years_ago ? ui(`card.ago_scale_${e.years_ago.unit}`, lang).replace('{n}', String(e.years_ago.n)) : undefined);
-    return scale ? r.year === scale.replace(/\s+/g, ' ') : /^\d{4}$/.test(r.year);
+    return scale ? r.year === scale.replace(/\s+/g, ' ') : /^\d{1,4}( a\.C\.| BC| до н\. э\.)?$/.test(r.year);
   };
   for (const lang of ['pt', 'en', 'ru']) {
     const page = await open(POMBAL[lang]);
@@ -57,11 +57,11 @@ if (want('years')) {
         const ry = y.getBoundingClientRect();
         const rc = card.getBoundingClientRect();
         const cs = getComputedStyle(y);
-        return { id: card.dataset.story, year: y.textContent.replace(/\s+/g, ' ').trim(), visible: y.checkVisibility(), left: ry.right <= rc.left, bc: y.classList.contains('feed__year--bc'), size: parseFloat(cs.fontSize), weight: Number(cs.fontWeight), meta: card.querySelector('.ecard__meta').innerText.replace(/\s+/g, ' ').trim() };
+        return { id: card.dataset.story, year: y.textContent.replace(/\u2060/g, '').replace(/\s+/g, ' ').trim(), visible: y.checkVisibility(), left: ry.right <= rc.left, bc: y.classList.contains('feed__year--bc'), size: parseFloat(cs.fontSize), weight: Number(cs.fontWeight), meta: card.querySelector('.ecard__meta').innerText.replace(/\s+/g, ' ').trim() };
       });
       return { rows, vw: innerWidth, sw: document.documentElement.scrollWidth };
     });
-    ok(`years (${lang}): every story has its year on the scale, left of the card, large (18 px or more; a date before the common era, set in two lines, 16 px) and bold`, m.rows.length > 0 && m.rows.every((r) => yearIsRight(r, lang) && r.visible && r.left && r.size >= (r.bc ? 16 : 18) && r.weight >= 600), JSON.stringify(m.rows[0]));
+    ok(`years (${lang}): every story has its year on the scale, left of the card, large (18 px or more; a date before the common era, set in two lines, 16 px) and bold`, m.rows.length > 0 && m.rows.every((r) => yearIsRight(r, lang) && r.visible && r.left && r.size >= (r.bc ? 16 : 18) && r.weight >= 600), JSON.stringify(m.rows.find((r) => !(yearIsRight(r, lang) && r.visible && r.left && r.size >= (r.bc ? 16 : 18) && r.weight >= 600)) ?? m.rows[0]));
     ok(`years (${lang}): the line of the card carries a full date only when the data has one, never a bare year beside the scale`, m.rows.every((r) => !new RegExp(`^${r.year}\\s*·`).test(r.meta)), m.rows.map((r) => r.meta).join(' | '));
     ok(`years (${lang}): no sideways scroll`, m.sw <= m.vw);
     await page.close();
