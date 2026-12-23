@@ -1,0 +1,139 @@
+id: fronteira-alcanices-1297
+slug:
+  pt: a-fronteira-tracada-em-1297
+  en: the-border-drawn-in-1297
+  ru: granitsa-kotoruyu-proveli-v-1297-godu
+title:
+  pt: A fronteira traçada em 1297
+  en: The Border Drawn in 1297
+  ru: Граница, которую провели в 1297 году
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1297
+place:
+  name:
+    pt: Sabugal
+    en: Sabugal
+    ru: Сабугал
+  short:
+    pt: Sabugal
+    en: Sabugal
+    ru: Сабугал
+  lat: 40.3513139
+  lon: -7.0939806
+bridge:
+  name: Castelo do Sabugal
+  title:
+    pt: Castelo do Sabugal
+    en: Sabugal Castle
+    ru: Замок Сабугал
+  address: Sabugal
+  lat: 40.3513139
+  lon: -7.0939806
+  maps_url: https://www.google.com/maps/place/Sabugal+Castle/@40.351318,-7.0965555,17z/data=!3m1!4b1!4m6!3m5!1s0xd3d00a0b4c7ed37:0x66d46e42ad03ce8a!8m2!3d40.3513139!4d-7.0939806!16s%2Fm%2F0589gjm!18m1!1e1
+  url: https://www.infopedia.pt/$castelo-do-sabugal
+  note:
+    pt: O castelo que D. Dinis construiu para lá do Côa; a sua torre de menagem tem cinco lados.
+    en: The castle King Dinis built beyond the Côa; its keep has five sides.
+    ru: Замок, который король Диниш построил за рекой Коа; его главная башня пятиугольная.
+area: sabugal
+threads:
+  - poder-e-revolta
+importance: 2
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: A fronteira de Portugal foi traçada em 1297 e quase não mudou.
+  en: Portugal’s border was drawn in 1297, and it has barely changed since.
+  ru: Границу Португалии провели в 1297 году, и она почти не менялась.
+seo:
+  title:
+    pt: Uma das fronteiras mais antigas do mundo · Sabugal, 1297
+    en: One of the World’s Oldest Borders · Sabugal, 1297
+    ru: Одна из старейших границ мира · Сабугал, 1297
+story:
+  pt: |-
+    No final do século XIII, Portugal tinha reconquistado aos mouros tudo até ao Algarve, mas a leste disputava terras com Castela. As terras para lá do rio Côa, o Riba-Côa, com castelos como o do Sabugal, eram castelhanas.
+
+    Em 1296, D. Dinis aproveitou a agitação em Castela, onde o rei era uma criança, e ocupou o Riba-Côa. Em 1297, na vila de Alcañices, os reis assinaram um tratado. O Riba-Côa ficou para Portugal, e também Olivença, e em troca Portugal renunciou a Aroche e Aracena, do outro lado da fronteira.
+
+    A fronteira traçada então quase não mudou. É considerada uma das mais antigas do mundo.
+  en: |-
+    By the late 13th century, Portugal had won back everything from the Moors down to the Algarve, but in the east it was quarreling with Castile. The lands beyond the Côa River, Riba-Côa, with castles such as Sabugal, belonged to Castile.
+
+    In 1296, King Dinis took advantage of turmoil in Castile, where the king was a child, and occupied Riba-Côa. In 1297, in the town of Alcañices, the kings signed a treaty. Riba-Côa stayed with Portugal, Olivença went to Portugal too, and in return Portugal gave up its claims to Aroche and Aracena on the other side of the border.
+
+    The border drawn then has barely changed. It is considered one of the oldest in the world.
+  ru: |-
+    К концу XIII века Португалия отвоевала у мавров всё до Алгарве, но на востоке спорила с Кастилией. Земли за рекой Коа, Риба-Коа, с крепостями вроде Сабугала, были кастильскими.
+
+    В 1296 году король Диниш воспользовался смутой в Кастилии, где королём был ребёнок, и занял Риба-Коа. В 1297 году в городке Альканьисес короли подписали договор. Риба-Коа осталась за Португалией, к ней отошла и Оливенса, а взамен Португалия отказалась от притязаний на Ароче и Арасену по ту сторону границы.
+
+    Граница, проведённая тогда, почти не изменилась. Её считают одной из самых старых в мире.
+meanwhile:
+  - scope: world
+    year: 1297
+    text:
+      pt: Na Escócia, William Wallace derrotou os ingleses em Stirling
+      en: In Scotland, William Wallace defeated the English at Stirling
+      ru: В Шотландии Уильям Уоллес разбил англичан у Стерлинга
+    source: https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge
+more:
+  pt: |-
+    «Quase» por causa de Olivença. A vila tornou-se portuguesa pelo tratado de 1297 e, em 1801, depois de uma guerra curta, a Espanha tomou-a pelo Tratado de Badajoz. No Congresso de Viena, em 1815, a Espanha prometeu devolver Olivença, mas nunca o fez. Portugal não reconhece oficialmente a vila como espanhola, e a disputa arrasta-se há mais de duzentos anos, embora quase não afete a vida dos habitantes.
+
+    Já o Sabugal, um dos castelos do Riba-Côa, recebeu de D. Dinis um castelo novo. A sua torre de menagem é pentagonal, e o castelo ficou conhecido como «castelo das cinco quinas». Há quem pense que os cinco cantos foram escolhidos de propósito: como os cinco escudos das armas de Portugal, sinal de que a terra era agora portuguesa para sempre.
+  en: |-
+    “Barely,” because of Olivença. The town became Portuguese under the 1297 treaty, and in 1801, after a short war, Spain took it by the Treaty of Badajoz. At the Congress of Vienna in 1815, Spain promised to give Olivença back, but never did. Portugal doesn’t officially recognize the town as Spanish, and the dispute has dragged on for more than two hundred years, though it hardly affects the lives of the people who live there.
+
+    Sabugal, one of the Riba-Côa strongholds, got a new castle from King Dinis. Its keep has five sides, and the castle became known as the “castle of five corners.” Some think the five corners were chosen on purpose: like the five shields on Portugal’s coat of arms, a sign that the land was now Portuguese for good.
+  ru: |-
+    «Почти» потому, что есть Оливенса. Этот город по договору 1297 года стал португальским, а в 1801 году, после короткой войны, Испания его забрала по договору в Бадахосе. На Венском конгрессе 1815 года Испания обещала вернуть Оливенсу, но так и не вернула. Португалия официально не признаёт город испанским, и спор тянется больше двухсот лет, хотя на жизнь самих жителей почти не влияет.
+
+    А Сабугал, одна из крепостей Риба-Коа, получил от Диниша новый замок. Его главная башня пятиугольная, и замок прозвали «замком пяти углов». Есть мнение, что пять углов выбрали со смыслом: как пять щитов на гербе Португалии, в знак того, что земля теперь навсегда португальская.
+myth:
+  verdict: part
+  statement:
+    pt: As fronteiras de Portugal não mudaram desde 1297
+    en: Portugal’s borders haven’t changed since 1297
+    ru: Границы Португалии не менялись с 1297 года
+  answer:
+    pt: Quase toda a fronteira é a mesma, mas Olivença, ganha em 1297, foi tomada pela Espanha em 1801, e a disputa continua.
+    en: Almost the whole border is the same, but Olivença, gained in 1297, was taken by Spain in 1801, and the dispute is still open.
+    ru: Почти вся граница та же, но город Оливенса, полученный в 1297 году, Испания забрала в 1801 году, и спор о нём не закрыт.
+sources:
+  - title: "Wikipedia: Treaty of Alcañices"
+    url: https://en.wikipedia.org/wiki/Treaty_of_Alca%C3%B1ices
+    type: reference
+    accessed: 2026-12-22
+  - title: "Wikipedia: Portugal–Spain border"
+    url: https://en.wikipedia.org/wiki/Portugal%E2%80%93Spain_border
+    type: reference
+    accessed: 2026-12-22
+  - title: Infopédia, Castelo do Sabugal
+    url: https://www.infopedia.pt/$castelo-do-sabugal
+    type: website
+    accessed: 2026-12-22
+  - title: "Unex: Frontera de Portugal (Alcañices)"
+    url: https://www.unex.es/estudiar-en-la-uex/otras-propuestas-formativas/mayores/archivos/ficheros/MA_Frontera_Portugal_UMEX_Post_031116.pdf
+    type: website
+    accessed: 2026-12-22
+image:
+  file: fronteira-alcanices-1297.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: sob um dossel, dois reis coroados e um frade que escreve num pergaminho, cercados de cavaleiros com cruzes; ao fundo, um rio, um castelo de torre alta num monte e marcos de pedra ao longo da colina."
+    en: "Blue-and-white azulejo panel: under a canopy, two crowned kings and a friar writing on a scroll, surrounded by knights with crosses; behind them a river, a castle with a tall keep on a hill, and stone boundary markers along the slope."
+    ru: "Панно из сине-белых азулежу: под навесом два короля в коронах и монах, пишущий на свитке, вокруг рыцари с крестами; позади река, замок с высокой башней на холме и пограничные камни вдоль склона."
+  caption:
+    pt: A assinatura do tratado de Alcañices, 1297. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: The signing of the Treaty of Alcañices, 1297. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Подписание договора в Альканьисесе, 1297 год. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true

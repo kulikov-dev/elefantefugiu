@@ -416,3 +416,28 @@
   name: { pt: Pico, en: Pico, ru: Пику }
   center: { lat: 38.4, lon: -28.25 }
   radius_km: 25
+- id: guimaraes
+  name: { pt: Guimarães, en: Guimarães, ru: Гимарайнш }
+  name_of: { pt: de Guimarães, ru: Гимарайнша }
+  center: { lat: 41.4468, lon: -8.2907 }
+  radius_km: 4
+- id: nazare
+  name: { pt: Nazaré, en: Nazaré, ru: Назаре }
+  name_of: { pt: da Nazaré, ru: Назаре }
+  center: { lat: 39.6025, lon: -9.0703 }
+  radius_km: 3
+- id: mertola
+  name: { pt: Mértola, en: Mértola, ru: Мертола }
+  name_of: { pt: de Mértola, ru: Мертолы }
+  center: { lat: 37.6407, lon: -7.6633 }
+  radius_km: 3
+- id: obidos
+  name: { pt: Óbidos, en: Óbidos, ru: Обидуш }
+  name_of: { pt: de Óbidos, ru: Обидуша }
+  center: { lat: 39.3612, lon: -9.1573 }
+  radius_km: 3
+- id: sabugal
+  name: { pt: Sabugal, en: Sabugal, ru: Сабугал }
+  name_of: { pt: do Sabugal, ru: Сабугала }
+  center: { lat: 40.3513, lon: -7.0940 }
+  radius_km: 4

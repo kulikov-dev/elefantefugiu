@@ -1,0 +1,147 @@
+id: manifestis-probatum-1179
+slug:
+  pt: o-rei-a-quem-o-papa-chamou-duque-durante-36-anos
+  en: the-king-the-pope-called-a-duke-for-36-years
+  ru: korol-kotorogo-papa-36-let-zval-gertsogom
+title:
+  pt: O rei a quem o papa chamou duque durante 36 anos
+  en: The King the Pope Called a Duke for 36 Years
+  ru: Король, которого папа 36 лет звал герцогом
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1179
+place:
+  name:
+    pt: Coimbra
+    en: Coimbra
+    ru: Коимбра
+  short:
+    pt: Coimbra
+    en: Coimbra
+    ru: Коимбра
+  lat: 40.2109418
+  lon: -8.4287188
+bridge:
+  name: Mosteiro de Santa Cruz
+  title:
+    pt: Mosteiro de Santa Cruz
+    en: Monastery of Santa Cruz
+    ru: Монастырь Санта-Круш
+  address: Praça 8 de Maio, Coimbra
+  lat: 40.2109418
+  lon: -8.4287188
+  maps_url: https://www.google.com/maps/place/%D0%9C%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C+%D0%A1%D0%B0%D0%BD%D1%82%D0%B0-%D0%9A%D1%80%D1%83%D1%88/@40.2109459,-8.4312937,17z/data=!3m1!4b1!4m6!3m5!1s0xd22f90f556a499d:0x6ac641703dfbe37d!8m2!3d40.2109418!4d-8.4287188!16zL20vMDczMHR2!18m1!1e1
+  url: https://en.wikipedia.org/wiki/Monastery_of_Santa_Cruz,_Coimbra
+  note:
+    pt: Mosteiro no centro de Coimbra onde estão sepultados D. Afonso Henriques e o seu filho D. Sancho I.
+    en: A monastery in the center of Coimbra where Afonso Henriques and his son Sancho I are buried.
+    ru: Монастырь в центре Коимбры, где похоронены Афонсу Энрикеш и его сын Саншу I.
+area: coimbra
+threads:
+  - poder-e-revolta
+importance: 1
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: Para ser rei, D. Afonso Henriques entregou o seu país ao papa.
+  en: To become king, Afonso Henriques handed his country over to the pope.
+  ru: Чтобы стать королём, Афонсу Энрикеш отдал свою страну папе.
+seo:
+  title:
+    pt: O rei a quem o papa chamou duque · Coimbra, 1179
+    en: The King the Pope Called a Duke · Coimbra, 1179
+    ru: Король, которого папа 36 лет звал герцогом · Коимбра, 1179
+story:
+  pt: |-
+    D. Afonso Henriques intitulou-se rei em 1139, mas os outros soberanos não tinham pressa em reconhecê-lo. Para o rei de Leão, continuava a ser um vassalo, e só o papa podia reconhecer verdadeiramente o novo reino.
+
+    Em 1143, Afonso escreveu ao papa: entregava Portugal à proteção de São Pedro e pagaria a Roma quatro onças de ouro por ano. Em troca, pedia proteção contra os vizinhos.
+
+    O papa respondeu em 1144 e aceitou a oferta, mas na carta chamou a Afonso «ilustre duque» e a Portugal simplesmente «terra». O reino só foi reconhecido em 1179, pela bula do papa Alexandre III. O tributo subiu então para dois marcos de ouro por ano.
+  en: |-
+    Afonso Henriques called himself king in 1139, but other rulers were in no hurry to agree. To the king of León he was still a vassal, and only the pope could truly recognize a new kingdom.
+
+    In 1143, Afonso wrote to the pope: he placed Portugal under the protection of Saint Peter and would pay Rome four ounces of gold a year. In return, he asked for protection from his neighbors.
+
+    The pope answered in 1144 and accepted the offer, but in his letter he called Afonso an “illustrious duke” and Portugal merely a “land.” The kingdom was recognized only in 1179, by a bull of Pope Alexander III. The tribute then went up to two marks of gold a year.
+  ru: |-
+    Афонсу Энрикеш назвал себя королём в 1139 году, но другие правители не спешили с этим соглашаться. Для короля Леона он оставался вассалом, а признать новое королевство по-настоящему мог только папа.
+
+    В 1143 году Афонсу написал папе: он отдаёт Португалию под покровительство святого Петра и будет платить Риму четыре унции золота в год. Взамен просил защиты от соседей.
+
+    Папа ответил в 1144 году и подарок принял, но в письме назвал Афонсу «славным герцогом», а Португалию просто «землёй». Королевство признали только в 1179 году, буллой папы Александра III. Дань при этом выросла до двух марок золота в год.
+meanwhile:
+  - scope: world
+    year: 1179
+    text:
+      pt: Na Alemanha morreu Hildegarda de Bingen, freira, compositora e cientista
+      en: In Germany, Hildegard of Bingen, nun, composer and scientist, died
+      ru: В Германии умерла Хильдегарда Бингенская, монахиня, композитор и учёный
+    source: https://en.wikipedia.org/wiki/Hildegard_of_Bingen
+more:
+  pt: |-
+    A bula «Manifestis probatum» deu a Afonso e aos seus herdeiros «a honra e a dignidade de reis» e confirmou-lhes as terras conquistadas aos mouros. Os vizinhos cristãos já não podiam dizer que essas terras eram suas por direito. Para a obter, Afonso esperou 36 anos, e recebeu-a já velho.
+
+    O próprio Afonso morreu seis anos depois, em 1185, e está sepultado no Mosteiro de Santa Cruz, em Coimbra, a capital de então. Já o ouro continuou a seguir para Roma por intermédio do arcebispo de Braga durante muito tempo: os papas seguintes confirmaram a bula, e Portugal pagou por ela até ao reinado de D. Afonso III, bisneto do primeiro rei.
+  en: |-
+    The bull “Manifestis probatum” gave Afonso and his heirs “the honor and dignity of kings” and confirmed their hold on the lands taken from the Moors. Christian neighbors could no longer claim those lands as rightfully theirs. Afonso had waited 36 years for it, and he received it as an old man.
+
+    Afonso himself died six years later, in 1185, and is buried in the Monastery of Santa Cruz in Coimbra, the capital at the time. The gold, though, kept flowing to Rome through the archbishop of Braga for a long time: later popes confirmed the bull, and Portugal paid for it until the reign of Afonso III, the first king’s great-grandson.
+  ru: |-
+    Булла «Manifestis probatum» дала Афонсу и его наследникам «честь и достоинство королей» и закрепила за ними земли, отвоёванные у мавров. Христианские соседи больше не могли сказать, что эти земли их по праву. Чтобы получить её, Афонсу ждал 36 лет, и до неё дожил уже стариком.
+
+    Сам Афонсу умер через шесть лет, в 1185 году, и похоронен в монастыре Санта-Круш в Коимбре, тогдашней столице. А золото шло в Рим через архиепископа Браги ещё долго: следующие папы подтверждали буллу, и Португалия платила за неё до правления Афонсу III, правнука первого короля.
+myth:
+  verdict: myth
+  statement:
+    pt: O papa reconheceu Portugal como reino logo à primeira
+    en: The pope recognized Portugal as a kingdom right away
+    ru: Папа признал Португалию королевством сразу
+  answer:
+    pt: Durante 36 anos o papa recebeu tributo em ouro e chamou duque a Afonso. O reino só foi reconhecido pela bula de 1179.
+    en: For 36 years the pope took gold as tribute and called Afonso a duke. The kingdom was recognized only by the bull of 1179.
+    ru: Сначала папа 36 лет брал дань золотом и называл Афонсу герцогом. Королевство признали только буллой 1179 года.
+sources:
+  - title: "Wikipedia: Manifestis Probatum"
+    url: https://en.wikipedia.org/wiki/Manifestis_Probatum
+    type: reference
+    accessed: 2026-12-22
+image:
+  file: manifestis-probatum-1179.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: numa sala românica de colunas e abóbadas, o papa sentado no trono entrega um pergaminho com selo a um homem ajoelhado de capa; um rapaz abre um cofre de moedas de ouro e o clero assiste."
+    en: "Blue-and-white azulejo panel: in a Romanesque hall of columns and vaults, the pope on his throne hands a sealed scroll to a kneeling man in a cloak; a boy opens a chest of gold coins while clergy look on."
+    ru: "Панно из сине-белых азулежу: в романском зале с колоннами и сводами папа на троне вручает свиток с печатью коленопреклонённому человеку в плаще; юноша открывает сундук с золотыми монетами, вокруг стоит духовенство."
+  caption:
+    pt: O papa, a bula e o tributo em ouro, século XII. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: The pope, the bull and the tribute in gold, 12th century. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Папа, булла и дань золотом, XII век. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: manifestis-probatum-1179-detalhe.webp
+  alt:
+    pt: Pergaminho medieval com escrita cerrada, um selo circular e assinaturas de cardeais.
+    en: A medieval parchment with dense script, a round seal and cardinals’ signatures.
+    ru: Средневековый пергамент с плотным текстом, круглой печатью и подписями кардиналов.
+  caption:
+    pt: A bula «Manifestis probatum» na confirmação de 1212, do papa Inocêncio III a Afonso II. Arquivo Nacional da Torre do Tombo.
+    en: The bull “Manifestis probatum” in its confirmation of 1212, from Pope Innocent III to Afonso II. Torre do Tombo National Archive.
+    ru: "Булла «Manifestis probatum» в подтверждении 1212 года: папа Иннокентий III — Афонсу II. Национальный архив Торре-ду-Томбу."
+  author:
+    pt: Chancelaria papal
+    en: Papal chancery
+    ru: Папская канцелярия
+  license: Public domain
+  source_url: https://commons.wikimedia.org/wiki/File:Bull_Manifestis_Probatum_of_Pope_Innocent_III_addressed_to_Afonso_II_of_Portugal.jpg
+  ai: false
+  focus: 50% 30%
+related:
+  - sao-mamede-1128
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true

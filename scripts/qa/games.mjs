@@ -85,7 +85,7 @@ if (want('page')) {
     const h = await head(page);
     ok(`${lang}: one h1, "${ui('pages.games.title', lang)}", for screen readers only (it repeats the active item of the menu: visually hidden)`, h.h1 === ui('pages.games.title', lang) && (await page.$$eval('h1', (l) => l.length)) === 1 && (await page.$eval('h1', (e) => e.classList.contains('visually-hidden') && e.getBoundingClientRect().width <= 1)), h.h1);
     ok(`${lang}: indexable, hreflang for the three languages, in the sitemap`, !/noindex/.test(h.robots) && ['en', 'pt', 'ru'].every((l) => h.alt.includes(l)) && sitemap.includes(`/${lang}/${GAMES[lang]}/`), `${h.robots} ${h.alt}`);
-    const cards = await page.evaluate(() => [...document.querySelectorAll('.game-card')].map((c) => {
+    const cards = await page.evaluate(() => [...document.querySelectorAll('.game-card:not([data-game-card="cabinet"])')].map((c) => {
       const img = c.querySelector('img');
       const r = img?.getBoundingClientRect();
       return { href: c.getAttribute('href'), name: c.querySelector('h2')?.textContent.trim(), line: c.querySelector('.game-card__line')?.textContent.trim(), state: c.querySelector('[data-state]')?.textContent.trim(), ai: c.querySelector('figcaption')?.textContent.trim(), loaded: !!img && img.complete && img.naturalWidth > 0, ratio: r ? r.width / r.height : 0, natural: img ? img.naturalWidth / img.naturalHeight : 0, alt: img?.getAttribute('alt') };

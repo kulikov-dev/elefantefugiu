@@ -1,0 +1,151 @@
+id: mesquita-mertola-1238
+slug:
+  pt: a-mesquita-que-nao-conseguiram-esconder
+  en: the-mosque-they-couldnt-hide
+  ru: mechet-kotoruyu-ne-smogli-spryatat
+title:
+  pt: A mesquita que não conseguiram esconder
+  en: The Mosque They Couldn’t Hide
+  ru: Мечеть, которую не смогли спрятать
+epoch: nascimento-do-reino-e-reconquista
+level: story
+year: 1238
+place:
+  name:
+    pt: Mértola
+    en: Mértola
+    ru: Мертола
+  short:
+    pt: Mértola
+    en: Mértola
+    ru: Мертола
+  lat: 37.6383166
+  lon: -7.6636016
+bridge:
+  name: Igreja Matriz de Mértola
+  title:
+    pt: Igreja Matriz de Mértola
+    en: Mértola Parish Church (former mosque)
+    ru: Приходская церковь Мертолы (бывшая мечеть)
+  address: Mértola
+  lat: 37.6383166
+  lon: -7.6636016
+  maps_url: https://www.google.com/maps/place/Igreja+Matriz+de+Nossa+Senhora+da+Anuncia%C3%A7%C3%A3o/@37.6383208,-7.6661765,17z/data=!3m1!4b1!4m6!3m5!1s0xd107b85c627635f:0x444583cba80cb229!8m2!3d37.6383166!4d-7.6636016!16s%2Fm%2F0h7nmrq!18m1!1e1
+  url: https://www.infopedia.pt/artigos/$igreja-matriz-de-mertola
+  note:
+    pt: Igreja branca na colina sobre o Guadiana, com uma floresta de colunas e o nicho do mihrab virado para Meca.
+    en: A white church on the hill above the Guadiana, with a forest of columns and the mihrab niche facing Mecca.
+    ru: Белая церковь на холме над Гвадианой, внутри лес колонн и ниша михраба, указывающая на Мекку.
+area: mertola
+threads:
+  - engenho
+  - gente-como-nos
+importance: 2
+label: documented
+min_age: all
+sensitive: false
+hook:
+  pt: Os cavaleiros tomaram a vila e começaram a dizer missa na mesquita.
+  en: The knights took the town and started saying Mass in the mosque.
+  ru: Рыцари взяли город и начали служить мессу прямо в мечети.
+story:
+  pt: |-
+    Na segunda metade do século XII, em Mértola, porto comercial no rio Guadiana, havia uma mesquita com vinte colunas e portas com arcos em ferradura. Na parede sul ficava o mihrab, um nicho que indica a direção de Meca.
+
+    Em 1238, Mértola foi tomada pela Ordem de Santiago. Os cavaleiros não construíram uma igreja nova: simplesmente sagraram a mesquita como igreja e começaram a dizer missa nela. O mihrab ficou no seu lugar.
+
+    Assim o edifício ficou quase trezentos anos. Em 1532, já degradado, foi remodelado: passou a ter doze colunas, e o que lembrava a mesquita procurou-se retirar ou tapar. O mihrab foi coberto de reboco.
+  en: |-
+    In the second half of the 12th century, Mértola, a trading port on the Guadiana River, had a mosque with twenty columns and doorways with horseshoe arches. In its south wall was the mihrab, a niche that shows the direction of Mecca.
+
+    In 1238, Mértola was taken by the Order of Santiago. The knights didn’t build a new church: they simply consecrated the mosque as a church and began saying Mass in it. The mihrab stayed where it was.
+
+    The building stood like that for almost three hundred years. In 1532, by then run-down, it was rebuilt: it now had twelve columns, and whatever recalled the mosque was removed or covered up. The mihrab was plastered over.
+  ru: |-
+    Во второй половине XII века в Мертоле, торговом порту на реке Гвадиана, стояла мечеть с двадцатью колоннами и подковообразными арками дверей. В южной стене была ниша-михраб, указывающая направление на Мекку.
+
+    В 1238 году Мертолу взял рыцарский орден Сантьяго. Строить новую церковь рыцари не стали: мечеть просто освятили как церковь и стали служить в ней мессу. Михраб остался на месте.
+
+    Так здание простояло почти триста лет. В 1532 году его, обветшавшее, перестроили: колонн стало двенадцать, а то, что напоминало о мечети, постарались убрать или закрыть. Михраб замазали штукатуркой.
+meanwhile:
+  - scope: world
+    year: 1238
+    text:
+      pt: Em Granada começou a construção da Alhambra
+      en: In Granada, work began on the Alhambra
+      ru: В Гранаде начали строить Альгамбру
+    source: https://en.wikipedia.org/wiki/Alhambra
+more:
+  pt: |-
+    Esconder não foi assim tão fácil. Através das paredes novas continuavam a ver-se quatro portas antigas com arcos em ferradura, e debaixo do reboco o nicho sobreviveu. Quando os restauradores tiraram o reboco, ficou claro que ali estava a mesquita mais bem conservada de Portugal: noutros lugares restam alicerces ou troços de parede, aqui está quase o edifício inteiro.
+
+    Mértola gosta da sua história islâmica. A vila chama-se a si mesma «vila-museu», tem um museu islâmico e realiza um festival islâmico. Na igreja entra-se como em qualquer igreja paroquial, e o mihrab vê-se atrás do altar.
+  en: |-
+    Hiding it wasn’t so easy. Four old doorways with horseshoe arches still showed through the new walls, and under the plaster the niche survived. When restorers removed the plaster, it became clear this was the best-preserved mosque in Portugal: elsewhere only foundations or stretches of wall remain, but here almost the whole building stands.
+
+    Mértola is proud of its Islamic past. The town calls itself a “museum town,” has an Islamic museum, and holds an Islamic festival. People walk into the church as into any parish church, and the mihrab can be seen behind the altar.
+  ru: |-
+    Прятать оказалось не так просто. Сквозь новые стены по-прежнему проступали четыре старые двери с подковообразными арками, а под штукатуркой уцелела ниша. Когда реставраторы сняли штукатурку, стало ясно, что перед ними лучше всех сохранившаяся мечеть Португалии: где-то ещё от мечетей остались фундаменты или куски стен, а здесь стоит почти целое здание.
+
+    Мертола вообще любит свою мавританскую историю. Город называет себя «музеем под открытым небом», в нём есть исламский музей и проходит исламский фестиваль. В саму церковь заходят как в обычную приходскую, и михраб видно за алтарём.
+myth:
+  verdict: myth
+  statement:
+    pt: Em Portugal não sobrou nenhuma mesquita medieval
+    en: No medieval mosque survives in Portugal
+    ru: В Португалии не сохранилось ни одной мечети средневековья
+  answer:
+    pt: Em Mértola está uma mesquita do século XII, transformada em igreja em 1238. Lá dentro ainda existe o mihrab.
+    en: In Mértola stands a 12th-century mosque, turned into a church in 1238. The mihrab is still inside.
+    ru: В Мертоле стоит мечеть XII века, превращённая в церковь в 1238 году. Внутри до сих пор есть михраб.
+sources:
+  - title: Church of Nossa Senhora da Anunciação (ancient-history-sites)
+    url: https://www.ancient-history-sites.com/?p=225777
+    type: website
+    accessed: 2026-12-22
+  - title: "Wikipedia: List of former mosques in Portugal"
+    url: https://en.wikipedia.org/wiki/List_of_former_mosques_in_Portugal
+    type: reference
+    accessed: 2026-12-22
+  - title: "Middle East Eye: Echoes of al-Andalus"
+    url: https://www.middleeasteye.net/discover/portugal-celebrates-islamic-heritage-al-andalus
+    type: website
+    accessed: 2026-12-22
+  - title: "Infopédia: Igreja Matriz de Mértola"
+    url: https://www.infopedia.pt/artigos/$igreja-matriz-de-mertola
+    type: website
+    accessed: 2026-12-22
+image:
+  file: mesquita-mertola-1238.webp
+  alt:
+    pt: "Painel de azulejos azuis e brancos: numa sala de colunas, cavaleiros de manto branco com a cruz de Santiago ajoelham-se diante de um padre que ergue um crucifixo; ao fundo, um nicho com arco em ferradura, e à esquerda uma porta de arco em ferradura aberta."
+    en: "Blue-and-white azulejo panel: in a hall of columns, knights in white mantles with the cross of Santiago kneel before a priest raising a crucifix; behind him is a niche with a horseshoe arch, and on the left an open doorway with a horseshoe arch."
+    ru: "Панно из сине-белых азулежу: в зале с колоннами рыцари в белых плащах с крестом Сантьяго стоят на коленях перед священником, который поднимает распятие; за ним ниша с подковообразной аркой, а слева открытая дверь с такой же аркой."
+  caption:
+    pt: A Ordem de Santiago na mesquita de Mértola, 1238. Ilustração em estilo azulejo, criada por IA. Não é uma imagem histórica.
+    en: The Order of Santiago in the mosque of Mértola, 1238. Azulejo-style illustration, created by AI. Not a historical image.
+    ru: Орден Сантьяго в мечети Мертолы, 1238 год. Иллюстрация в стиле азулежу, создана ИИ. Не историческое изображение.
+  author: Gemini (AI)
+  license: AI-generated
+  ai: true
+  focus: 50% 50%
+detail_image:
+  file: mesquita-mertola-1238-detalhe.webp
+  alt:
+    pt: "Interior branco da igreja de Mértola: abóbadas de nervuras sobre colunas de pedra e o nicho do mihrab ao fundo."
+    en: "The white interior of the church in Mértola: ribbed vaults on stone columns and the mihrab niche at the back."
+    ru: "Белый интерьер церкви в Мертоле: рёберные своды на каменных колоннах и ниша михраба в глубине."
+  caption:
+    pt: Interior da Igreja Matriz de Mértola, antiga mesquita.
+    en: Inside the Mother Church of Mértola, the former mosque.
+    ru: Внутри главной церкви Мертолы, бывшей мечети.
+  author: Inacio Pires
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  source_url: https://commons.wikimedia.org/wiki/File:Interior_da_Igreja_Matriz,_de_Mértola.jpg
+  ai: false
+  focus: 50% 50%
+status: ready
+published: 2026-12-22
+placeholder: false
+ru_ready: true
