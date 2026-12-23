@@ -93,6 +93,7 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
       const r = el.getBoundingClientRect();
       return {
         tag: el.tagName.toLowerCase(),
+        word: el.classList.contains('cw'), // a rarity word of the cabinet: a button set inside a line of text, like a link
         name: (el.getAttribute('aria-label') || el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40),
         outline: cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) >= 2,
         h: Math.round(r.height),
@@ -104,7 +105,7 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
     if (!info) break;
     seen.push(info);
     if (!info.outline) bad.push(`${info.tag} "${info.name}" has no focus outline`);
-    if (info.h < 40 && info.tag !== 'a') bad.push(`${info.tag} "${info.name}" height ${info.h}px`);
+    if (info.h < 40 && info.tag !== 'a' && !info.word) bad.push(`${info.tag} "${info.name}" height ${info.h}px`);
     if (!info.visible || info.hidden) bad.push(`focus landed on a hidden element: ${info.name}`);
     if (seen.length > 1 && seen.at(-1).name === seen[0].name) break;
   }

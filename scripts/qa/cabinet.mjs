@@ -311,7 +311,10 @@ if (want('sardines')) {
   await partial.close();
 }
 
-if (want('closed')) {
+// The real build is closed only while the cabinet has no opening day (src/lib/cabinet-config.mjs); once it is open, the closed state is not in dist/ to look at.
+const realIsClosed = async () => { const p = await open(REAL, `/pt/${PAGES.games.pt}/`); const open_ = await p.evaluate(() => !!document.querySelector('[data-cabinet-card]')); await p.close(); return !open_; };
+if (want('closed') && !(await realIsClosed())) console.log('SKIP  closed, preview: the cabinet is open in the real build, there is no closed state to check');
+else if (want('closed')) {
   if (!existsSync(new URL('../../dist/index.html', import.meta.url))) throw new Error('There is no build in dist/.');
   const hub = await open(REAL, `/pt/${PAGES.games.pt}/`);
   const closed = await hub.evaluate(() => ({ card: !!document.querySelector('[data-cabinet-card]'), link: !!document.querySelector('.site-footer a[href*="/gabinete/"]'), mark: document.documentElement.dataset.cabinet ?? '' }));
